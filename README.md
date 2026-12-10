@@ -29,7 +29,7 @@ iShop is a complete electronic e-commerce site, providing end-to-end functionali
 
 1. `cd frontend`
 2. Install dependencies: `npm install`
-3. Create `.env` file in the `frontend/` directory with `VITE_BACKEND_URL=http://localhost:5000`
+3. Create `.env` file in the `frontend/` directory with `VITE_BACKEND_URL=http://localhost:3010`
 4. Start dev server: `npm run dev`
 
 ### Backend Setup
@@ -50,6 +50,9 @@ Create a PostgreSQL database and a table named `products` with the following col
 - `category` (VARCHAR): Category name (e.g., "laptops", "phones").
 - `main_image` (VARCHAR): URL or path to the main product image.
 - `price` (NUMERIC): Product price.
+
+To setup:
+`node constants/pushdb.js`
 
 ### Usage
 
