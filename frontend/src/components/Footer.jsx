@@ -87,18 +87,17 @@ function Footer() {
               Stay connected
             </h3>
             <div className="space-y-2 text-sm">
-              <p className="font-semibold text-slate-100">Star Tech Ltd</p>
+              <p className="font-semibold text-slate-100">iShop Ltd</p>
               <p className="text-slate-400">
                 Head Office: 28 Kazi Nazrul Islam Ave, Navana Zohura Square,
                 Dhaka 1000
               </p>
               <p className="mt-2 text-slate-400">
-                Email:{" "}
                 <a
                   href="mailto:webteam@startechbd.com"
                   className="text-orange-400 hover:text-orange-300"
                 >
-                  hello@startechbd.com
+                  hello@ishopbd.com
                 </a>
               </p>
             </div>
@@ -110,7 +109,7 @@ function Footer() {
           {/* app row */}
           <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
             <p className="text-sm text-slate-400">
-              Experience Star Tech on your mobile:
+              Experience iShop on your mobile:
             </p>
             <div className="flex flex-wrap gap-3">
               <button className="inline-flex items-center gap-2 rounded-lg border border-slate-700 px-4 py-2 text-xs font-medium text-slate-100 hover:bg-slate-900 transition">
@@ -131,7 +130,7 @@ function Footer() {
           {/* bottom row */}
           <div className="flex flex-col gap-4 border-t border-slate-800 pt-4 md:flex-row md:items-center md:justify-between">
             <p className="text-xs text-slate-500">
-              © 2026 Star Tech Ltd | All rights reserved
+              © 2026 iShop Ltd | All rights reserved
             </p>
 
             <div className="flex items-center gap-3">
@@ -162,7 +161,7 @@ function Footer() {
                 </Link>
               </div>
               <span className="hidden text-[11px] text-slate-500 md:inline">
-                Powered by Star Tech
+                Powered by iShop
               </span>
             </div>
           </div>
@@ -173,4 +172,3 @@ function Footer() {
 }
 
 export default Footer;
-

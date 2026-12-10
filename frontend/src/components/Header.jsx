@@ -52,7 +52,7 @@ export default function Header() {
       )}
 
       <Link to="/">
-        <img src="/startech.png" className="h-8 md:h-12" />
+        <img src="/ishop-logo.png" alt="iShop" className="h-8 md:h-12" />
       </Link>
 
       {/* Mobile search toggle */}

@@ -166,7 +166,7 @@ export default function ProductPage() {
           <span className="capitalize font-semibold">
             {category.replace(/-/g, " ")}
           </span>{" "}
-          from StarTech. We offer authentic products with competitive prices and
+          from iShop. We offer authentic products with competitive prices and
           excellent customer service. Browse our extensive collection to find
           the best deals on high-quality {category.replace(/-/g, " ")} from
           trusted brands. Shop now and enjoy fast delivery, warranty support,
