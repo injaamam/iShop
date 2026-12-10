@@ -5,7 +5,7 @@
     "price": "200000",
     "description": "Processor: 1 x Intel Xeon E-2314 2.8GHz, 4C/4T, 8GT/s, 8M Cache, Turbo (65W)\rMemory: 1 x HPE 16GB (1x16GB) DDR4-3200 RAM\rInternal Storage: 3x HPE 1TB SATA 6G HDD\rExpansion Slots: 1 standard (Low Profile) PCIe 4.0",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/hpe/proliant-microserver-gen10-plus-v2/proliant-microserver-gen10-plus-v2-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/hpe/proliant-microserver-gen10-plus-v2/proliant-microserver-gen10-plus-v2-01-500x500.webp",
     "Specifications": {
       "Processor": "1 x Intel Xeon E-2314 2.8GHz, 4C/4T, 8GT/s, 8M Cache, Turbo (65W)",
       "Memory": "1 x HPE 16GB (1x16GB) Single Rank x8 DDR4-3200 CAS-22-22-22 Unbuffered Standard Memory Kit and supports upto 64GB with 2 DIMM Slots",
@@ -46,7 +46,7 @@
     "price": "187000",
     "description": "Processor: Intel Xeon E-2314 2.8GHz, 8M Cache, 4C/4T, Turbo (65W), 3200 MT/s\rChassis Type: 3.5\" Chassis with up to 4 Hard Drives (SAS/SATA)\rMemory: 16GB UDIMM, 3200MT/s, ECC\rRAID Controller: PERC H355 Adapter FH  (RAID levels 0, 1, 10 )",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-t150/poweredge-t150-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-t150/poweredge-t150-01-500x500.webp",
     "Specifications": {
       "Processor": "Intel Xeon E-2314 2.8GHz, 8M Cache, 4C/4T, Turbo (65W), 3200 MT/s",
       "Motherboard": "PowerEdge T150 Motherboard with Broadcom 5720 Dual Port 1Gb On-Board LOM, V2",
@@ -81,7 +81,7 @@
     "price": "235000",
     "description": "Processor: Intel Xeon E-2334 3.4GHz, 8M Cache, 4C/8T, Turbo (65W), 3200 MT/s\rChassis Type: 3.5\" Chassis with up to 4 Hard Drives (SAS/SATA)\rMemory: 16GB UDIMM, 3200MT/s, ECC\rRAID Controller: PERC H355 Adapter FH (RAID levels 0, 1, 10 )",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-t150/poweredge-t150-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-t150/poweredge-t150-01-500x500.jpg",
     "Specifications": {
       "Processor": "Intel Xeon E-2334 3.4GHz, 8M Cache, 4C/8T, Turbo (65W), 3200 MT/s",
       "Memory": "16GB UDIMM, 3200MT/s, ECC",
@@ -114,7 +114,7 @@
     "price": "400000",
     "description": "Processor: 1 x Intel Xeon E-2314 2.8GHz 4-core 65W Processor \rMemory: 2 x HPE 16GB (1x32GB) DDR4-3200 RAM\rInternal Storage:  2 x HPE 1.2TB SAS 12G HDD\rExpansion Slots: 2 x PCIe Gen4 slots",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/hpe/proliant-dl20-gen10-plus/proliant-dl20-gen10-plus-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/hpe/proliant-dl20-gen10-plus/proliant-dl20-gen10-plus-01-500x500.webp",
     "Specifications": {
       "Processor": "1 x Intel Xeon E-2314 2.8GHz 4-core 65W Processor",
       "Memory": "HPE 32GB (2 x 16GB) Single Rank x8 DDR4-3200 CAS-22-22-22 Unbuffered Standard Memory Kit and supports upto 128GB with 4 DIMM Slots",
@@ -153,7 +153,7 @@
     "price": "430000",
     "description": "Processor: Intel Xeon E-2414 2.6G, 4C/4T, 12M Cache, Turbo, HT (55W) DDR5\rRAM: 2 x 16GB UDIMM, 4800MT/s\rStorage: 3 x 2TB Hard Drive SATA 6Gbps 7.2K 512n 3.5in Hot-Plug Hard Drive\rRAID Controller: PERC H755 SAS Front",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r360/poweredge-r360-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r360/poweredge-r360-500x500.webp",
     "Specifications": {
       "Processor": "1x Intel Xeon E-2414 2.6G, 4C/4T, 12M Cache, Turbo, HT (55W) DDR5",
       "Memory": "2 x 16GB UDIMM, 4800MT/s",
@@ -190,7 +190,7 @@
     "price": "710000",
     "description": "Processor: 2 x Intel 4310 2.1GHz/120W 12C/18MB DDR4 2667MHz\rRAM: 2 x 32GB RDIMM DRx4 3200 (8Gb)\rHDD: 3 x 2.4 TB 12G SAS 10K RPM SFF HDD (4K)\rRAID: Cisco 12G SAS, w/4GB FBWC Â (16 Drv) w/2U Brkt",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/cisco/ucs-c240-m6/ucs-c240-m6-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/cisco/ucs-c240-m6/ucs-c240-m6-01-500x500.jpg",
     "Specifications": {
       "Processor": "2 x Intel 4310 2.1GHz/120W 12C/18MB DDR4 2667MHz",
       "Memory": "2 x 32GB RDIMM DRx4 3200 (8Gb)",
@@ -219,7 +219,7 @@
     "price": "670000",
     "description": "Processor: 2 X Intel Xeon Silver 4309Y 2.8G, 8C/16T, 10.4GT/s, 12M Cache, Turbo, HT (105W)  DDR4-2666\rChassis Type: 2.5\" Chassis with up to 8 Hard Drives (SAS/SATA), 2 CPU\rMemory: 2 x 16GB RDIMM, 3200MT/s, Dual Rank\rRAID Controller: PERC H755 SAS Front",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/Dell/poweredge-t550/poweredge-t550-03-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/Dell/poweredge-t550/poweredge-t550-03-500x500.webp",
     "Specifications": {
       "Processor": "2 X Intel Xeon Silver 4309Y 2.8G, 8C/16T, 10.4GT/s, 12M Cache, Turbo, HT (105W)  DDR4-2666",
       "Memory": "2 x 16GB RDIMM, 3200MT/s, Dual Rank",
@@ -253,7 +253,7 @@
     "price": "747500",
     "description": "Processor: Intel Xeon Silver 4309Y 2.8G, 8C/16T, 10.4GT/s, 12M Cache, Turbo, HT (105W) DDR4-2666\rMemory: 2 x 32GB RDIMM, 3200MT/s, Dual Rank, Max Supported RAM 1TB, 16 RAM Slot\rHard Drive: 3 x 2.4TB Hard Drive SATA 12Gbps 10K RPM\rExpansion Slots: 2 x PCIe Gen4 slots + PCIe Gen [2 x16 Gen4 (x16), 1 x4 Gen3 (x8)]",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/Dell/poweredge-r450-64gb/poweredge-r450-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/Dell/poweredge-r450-64gb/poweredge-r450-01-500x500.webp",
     "Specifications": {
       "Processor": "Intel Xeon Silver 4309Y 2.8G, 8C/16T, 10.4GT/s, 12M Cache, Turbo, HT (105W) DDR4-2666",
       "Memory": "2 x 32GB RDIMM, 3200MT/s, Dual Rank, Max Supported RAM 1TB, 16 RAM Slot",
@@ -293,7 +293,7 @@
     "price": "820000",
     "description": "Processor: 2 x Intel 4314, 2.4GHz/120W 16C/24M DDR4 2667MHz\rRAM: 2 x 32GB RDIMM DRx4 3200 (8GB)\rHDD: 3 x 2.4 TB 12G SAS 10K RPM SFF HDD (4K)\rRAID: Cisco 12G SAS, w/4GB FBWC A (16Drv) w/2U Brkt",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/cisco/ucs-c240-m6/ucs-c240-m6-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/cisco/ucs-c240-m6/ucs-c240-m6-01-500x500.jpg",
     "Specifications": {
       "Processor": "2 x Intel 4314, 2.4GHz/120W 16C/24M DDR4 2667MHz",
       "Memory": "2 x 32GB RDIMM DRx4 3200 (8GB)",
@@ -322,7 +322,7 @@
     "price": "830000",
     "description": "Processor: 2 x Intel Xeon Silver 4309Y 2.8G, 8C/16T, 10.4GT/s, 12M Cache, Turbo, HT (105W)\rMemory: 64GB (2x32GB) RDIMM, 3200MT/s, Dual Rank\rStorage: 4 x 2.4TB 10K RPM SAS 12G 2.5in Hot-plug Hard Drive\rNetwork: Broadcom 57416 Dual Port 10GbE BASE-T Adapter, OCP NIC 3.0",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r750xs/poweredge-r750xs-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r750xs/poweredge-r750xs-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon Silver 4309Y 2.8G, 8C/16T, 10.4GT/s, 12M Cache, Turbo, HT (105W) DDR4-2666",
       "Motherboard": "PowerEdge R750xs Motherboard with Broadcom 5720 Dual Port 1Gb On-Board LOM",
@@ -361,7 +361,7 @@
     "price": "833000",
     "description": "Processor: 2x Intel Xeon Silver 4314 2.4GHz Up to 3.40GHz, 16C/32T, 10.4GT/s, 24M Cache\rMemory: 2 x 32GB RDIMM, 3200MT/s\rHard Drive: 2 X 2.4TB 10K RPM SAS 12Gbps 512e 2.5in Hot-plug Hard Drive\rChassis Type: 2.5\" Chassis with up to 16 Hard Drives (SAS/SATA), V3",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r750xs/poweredge-r750xs-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r750xs/poweredge-r750xs-01-500x500.webp",
     "Specifications": {
       "Processor": "Intel Xeon Silver 4314 2.4GHz Up to 3.40GHz, 16C/32T, 10.4GT/s, 24M Cache, Turbo, HT (135W) DDR4-2666",
       "Motherboard": "PowerEdge R750xs Motherboard with Broadcom 5720 Dual Port 1Gb On-Board LOM",
@@ -399,7 +399,7 @@
     "price": "850000",
     "description": "Processor: 2 x Intel Xeon Silver 4510 2.4G, 12C/24T, 16GT/s, 30M Cache\rMemory: 2 x 32GB RDIMM, 4800MT/s, Dual Rank, 16 DIMM Slot\rStorage: 2 x 960GB SSD, 2 x 2.4TB 10K SAS 12G 2.5in Hot-Plug Hard Drive\rNetwork: Broadcom 57416 Dual Port 10GbE BASE-T Adapter, OCP NIC 3.0",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r760xs/poweredge-r760xs-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r760xs/poweredge-r760xs-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon Silver 4510 2.4G, 12C/24T, 16GT/s, 30M Cache, Turbo, HT (150W) DDR5-4400",
       "Motherboard": "PowerEdge R760xs Motherboard with Broadcom 5720 Dual Port 1Gb On-Board LOM, MLK",
@@ -438,7 +438,7 @@
     "price": "1000000",
     "description": "Processor: 2 x Intel Xeon Silver 4514Y 2G, 16C/32T, 16GT/s, 30M Cache\rMemory: 2 x 32GB RDIMM, 4800MT/s, Dual Rank, 16 DIMM Slot\rStorage: 2 x 960GB SSD, 2 x 2.4TB 10K SAS 12G 2.5in Hot-Plug Hard Drive\rNetwork: Broadcom 57416 Dual Port 10GbE BASE-T Adapter, OCP NIC 3.0",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r760xs/poweredge-r760xs-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r760xs/poweredge-r760xs-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon Silver 4514Y 2G, 16C/32T, 16GT/s, 30M Cache, Turbo, HT (150W) DDR5-4400",
       "Motherboard": "PowerEdge R760xs Motherboard with Broadcom 5720 Dual Port 1Gb On-Board LOM, MLK",
@@ -477,7 +477,7 @@
     "price": "1090000",
     "description": "Processor: 2 x Intel Xeon Silver 4410Y 2G, 12C/24T, 16GT/s, 30M Cache, Turbo, HT (150W) DDR5-4000\rChassis Type: 2.5\" Chassis with up to 16 SAS/SATA Drives\rMemory: 2 x 32GB RDIMM, 4800MT/s Dual Rank\rExpansion Slots: Up to 8 x PCIe Slots",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r760/poweredge-r760-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r760/poweredge-r760-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon SIlver 4410Y 2G, 12C/24T, 16GT/s, 30M Cache, Turbo, HT (150W) DDR5-4000",
       "Memory": "2 x 32GB RDIMM, 4800MT/s Dual Rank",
@@ -514,7 +514,7 @@
     "price": "49201",
     "description": "Processor: 2 x Intel Xeon Gold 5320 2.2G, 26C/52T, 11.2GT/s, 39M Cache, Turbo, HT (185W) \rDDR4-2933Chassis Type: 2.5\" Chassis with up to 16 SAS/SATA Drives\rMemory: 2 x 32GB RDIMM, 3200MT/s, Dual Rank 16Gb BASE\rExpansion Slots: Up to 8 x PCIe Gen4 slots (up to 6 x16) with support for SNAP I/O modules",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r750/poweredge-r750-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r750/poweredge-r750-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon Gold 5320 2.2G, 26C/52T, 11.2GT/s, 39M Cache, Turbo, HT (185W) DDR4-2933",
       "Memory": "2 x 32GB RDIMM, 3200MT/s, Dual Rank 16Gb BASE",
@@ -551,7 +551,7 @@
     "price": "8279",
     "description": "Processor: 2 x Intel Xeon-Silver 4310 2.1GHz 12-core 120W Processor\rMemory: HPE 64GB (2 x32GB) Dual Rank x4 DDR4-3200 RAM\rInternal Storage: 3 X HPE 1.2TB SAS HDD\rExpansion Slots: Up to 8 PCIe  slots",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/hpe/proliant-dl380-gen10/proliant-dl380-gen10-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/hpe/proliant-dl380-gen10/proliant-dl380-gen10-01-500x500.jpg",
     "Specifications": {
       "Processor": "2 x Intel Xeon-Silver 4310 2.1GHz 12-core 120W Processor",
       "Memory": "HPE 64GB (2 x32GB) Dual Rank x4 DDR4-3200 CAS-22-22-22 Registered Smart Memory Kit and supports upto 8TB",
@@ -590,7 +590,7 @@
     "price": "39328",
     "description": "Processor: 2 x Intel 4310T 2.3GHz/105W 10C/15MB DDR4 2667MHz\rRAM: 2 x 32GB RDIMM DRx4 3200 (8Gb)\rHDD: 4 x 1.2 TB 12G SAS 10K RPM SFF HDD\rRAID: Cisco 12G SAS, w/4GB FBWC Â (16 Drv) w/2U Brkt",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/cisco/ucs-c240-m6/ucs-c240-m6-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/cisco/ucs-c240-m6/ucs-c240-m6-01-500x500.jpg",
     "Specifications": {
       "Processor": "2 x Intel 4310T 2.3GHz/105W 10C/15MB DDR4 2667MHz",
       "Memory": "2 x 32GB RDIMM DRx4 3200 (8Gb)",
@@ -620,7 +620,7 @@
     "price": "10257",
     "description": "Processor: 2 x Intel Xeon Silver 4314 2.4G, 16C/32T, 24M Cache (135W) DDR4-2666\rChassis Type: 2.5\" Chassis with up to 16 SAS/SATA Drives, 2 CPU\rMemory: 64GB RDIMM, 3200MT/s, Dual Rank\rBezel: PowerEdge 2U Standard Bezel",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r750/poweredge-r750-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r750/poweredge-r750-01-500x500.webp",
     "Specifications": {
       "Processor": "2 xIntel Xeon Silver 4314 2.4G, 16C/32T, 10.4GT/s, 24M Cache, Turbo, HT (135W)DDR4-2666",
       "Motherboard": "PowerEdge R750xs Motherboard with Broadcom 5720 Dual Port 1Gb On-Board LOM",
@@ -661,7 +661,7 @@
     "price": "1083",
     "description": "Processor: 2 x Intel Xeon Silver 4316 2.3G, 20C/40T, 10.4GT/s\rChassis Type: 2.5\" Chassis with up to 16 SAS/SATA Drives\rMemory: 2 x 32GB RDIMM, 3200MT/s, Dual Rank (32 DIMM Slot)\rBezel: PowerEdge 2U Standard Bezel",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r750/poweredge-r750-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r750/poweredge-r750-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon Silver 4316 2.3G, 20C/40T, 10.4GT/s, 30M Cache, Turbo, HT (150W) DDR4-2666",
       "Motherboard": "PowerEdge R750 Motherboard with Broadcom 57416 Dual Port 10GbE BASE-T Adapter, OCP NIC 3.0",
@@ -701,7 +701,7 @@
     "price": "15294",
     "description": "Processor: Intel Xeon Silver 4410Y 2G, 12C/24T, 16GT/s, 30M Cache, Turbo, HT (150W) DDR5-4000 \rMemory: 2 x 32GB RDIMM, 3200MT/s, Dual Rank (32 DIMM Slot)\rStorage: 2 x 2.4TB Hard Drive SAS 12G 10K 2.5in Hot-Plug\rNetwork: Broadcom 57416 Dual Port 10GbE BASE-T Adapter, OCP NIC 3.0",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r760xs/poweredge-r760xs-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r760xs/poweredge-r760xs-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon SIlver 4410Y 2G, 12C/24T, 16GT/s, 30M Cache, Turbo, HT (150W) DDR5-4000",
       "Motherboard": "PowerEdge R750 Motherboard with Broadcom 57416 Dual Port 10GbE BASE-T Adapter, OCP NIC 3.0",
@@ -741,7 +741,7 @@
     "price": "33918",
     "description": "Processor: 2x Intel Xeon-Silver 4416+ 2.0GHz 20-core 165W\rMemory: 64GB (2 x32GB) Dual Rank x8 DDR5-4800\rStorage: 3x 2.4TB SAS 12G Read Intensive SFF SSD\rPower Supply: 2x HPE 800W FS Platinum Power Supply Kit",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/hpe/proliant-dl380/proliant-dl380-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/hpe/proliant-dl380/proliant-dl380-01-500x500.webp",
     "Specifications": {
       "Processor": "2x Intel Xeon-Silver 4416+ 2.0GHz 20-core 165W Processor for HPE\r\n30 MB L3 Cache Per Processor",
       "Memory": "64GB (2 x32GB) Dual Rank x8 DDR5-4800 CAS-40-39-39 EC8 Registered Smart Memory Kit and supports up to 8TB",
@@ -778,7 +778,7 @@
     "price": "49542",
     "description": "Processor: 2x Intel Xeon-Silver 4410Y 2.0GHz 12-core 150W Processor\rMemory: 64GB (2 x32GB) Dual Rank x8 DDR5-4800\rStorage: 3x 2.4TB SAS 12G Read Intensive SFF SSD\rPower Supply: 2x HPE 800W FS Platinum Power Supply Kit",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/hpe/proliant-dl380/proliant-dl380-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/hpe/proliant-dl380/proliant-dl380-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon-Silver 4410Y 2.0GHz 12-core 150W Processor\r\n30 MB L3 Cache Per Processor",
       "Memory": "64GB (2 x32GB) Dual Rank x8 DDR5-4800 CAS-40-39-39 EC8 Registered Smart Memory Kit and supports up to 8TB",
@@ -815,7 +815,7 @@
     "price": "17539",
     "description": "Processor: 1 x Intel Xeon E-2356G 3.2GHz, 12M Cache, 6C/12T, Turbo (80W)\rMemory: 1 x 32GB UDIMM, 3200MHz\rHard Drive: 2 x 2TB 7.2K RPM NLSAS 12G 3.5in Hot-Plug Hard Drive\rNetwork: On-Board Broadcom 5720 Dual Port 1Gb LOM",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/dell-poweredge-r350/dell-poweredge-r350-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/dell-poweredge-r350/dell-poweredge-r350-001-500x500.webp",
     "Specifications": {
       "Processor": "Intel Xeon E-2356G 3.2GHz, 12M Cache, 6C/12T, Turbo (80W), 3200 MT/sDR4-2666",
       "Memory": "1 x 32GB UDIMM, 3200MT/s, ECC, 4 DIMM Slot, Supported up to 128GB",
@@ -846,7 +846,7 @@
     "price": "14648",
     "description": "Processor: 2 x Intel Xeon Gold 6426Y 2.5G, 16C/32T, 16GT/s, 37.5M Cache, Turbo, HT (185W)\rMemory: 4 x 32GB RDIMM, 4800MT/s Dual Rank\rStorage: 3 x 2.4TB Hard Drive SAS ISE 12Gbps 10K 512e 2.5in Hot-Plug\rNetwork: Broadcom 5720 Dual Port 1GbE LOM",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r660/poweredge-r660-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r660/poweredge-r660-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon Gold 6426Y 2.5G, 16C/32T, 16GT/s, 37.5M Cache, Turbo, HT (185W)",
       "Motherboard": "Motherboard supports ONLY CPUs below 250W. Cannot upgrade to CPUs 250W and above",
@@ -880,7 +880,7 @@
     "price": "3745",
     "description": "Processor: 2 x Intel Xeon Silver 12C/24T, 16GT/s, 30M Cache, Turbo, HT (150W)\rMemory: 4 x 32GB RDIMM, 4800MT/s Dual Rank\rStorage: 2 x 960GB SSD vSAS Mixed Use 12Gbps 512e 2.5in Hot-Plug ,AG Drive SED, 3DWPD\rNetwork: Broadcom 57416 Dual Port 10GbE BASE-T Adapter, OCP NIC 3.0",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r660xs/poweredge-r660xs-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r660xs/poweredge-r660xs-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon Silver 4410Y 2G, 12C/24T, 16GT/s, 30M Cache, Turbo, HT (150W)",
       "Memory": "4 x 32GB RDIMM, 4800MT/s Dual Rank",
@@ -913,7 +913,7 @@
     "price": "41709",
     "description": "Processor: 2 x Intel Xeon Silver 4416+ 20C/40T, 16GT/s, 37.5M Cache, Turbo, HT (165W) DDR5-4000\rMemory: 8 x 64GB RDIMM, 4800MT/s Dual Rank\rStorage: 5 x 2.4TB Hard Drive SAS ISE 12Gbps 10K 512e 2.5in Hot-Plug\rNetwork: Broadcom 5720 Dual Port 1GbE LOM",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r760-/poweredge-r760-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r760-/poweredge-r760-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon Silver 4416+ 2G, 20C/40T, 16GT/s, 37.5M Cache, Turbo, HT (165W) DDR5-4000",
       "Memory": "8 x 64GB RDIMM, 4800MT/s Dual Rank",
@@ -947,7 +947,7 @@
     "price": "5267",
     "description": "Processor: 2x Intel Xeon Gold 6442Y 2.6G, 24C/48T, 16GT/s, 60M Cache, Turbo, HT (225W)\rMemory: 4x 64GB RDIMM, 4800MT/s Dual Rank\rStorage: 3x 1.92TB SSD SAS, RI, up to 24Gbps 512e 2.5in Hot-Plug, AG Drive\rNetwork: Broadcom 57414 Dual Port 10/25GbE SFP28, OCP NIC 3.0",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r760xa/poweredge-r760xa-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r760xa/poweredge-r760xa-01-500x500.webp",
     "Specifications": {
       "Processor": "2x Intel Xeon Gold 6442Y 2.6G, 24C/48T, 16GT/s, 60M Cache, Turbo, HT (225W) DDR5-4800",
       "Motherboard": "R760XA Motherboard",
@@ -984,7 +984,7 @@
     "price": "1632",
     "description": "Processor: 2x Intel Xeon Platinum 8468 2.1G, 48C/96T, 16GT/s, 105M Cache, Turbo, HT (350W)\rMemory: 8x 128GB RDIMM, 4800MT/s Quad Rank\rStorage: 3x 1.92TB SSD SAS, RI, up to 24Gbps 512e 2.5in Hot-Plug, AG Drive\rNetwork: Broadcom 57414 Dual Port 10/25GbE SFP28, OCP NIC 3.0",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r760xa/poweredge-r760xa-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r760xa/poweredge-r760xa-01-500x500.webp",
     "Specifications": {
       "Processor": "2x Intel Xeon Platinum 8468 2.1G, 48C/96T, 16GT/s, 105M Cache, Turbo, HT (350W) DDR5-4800",
       "Motherboard": "R760XA Motherboard",
@@ -1021,7 +1021,7 @@
     "price": "14137",
     "description": "Processor: 1x Intel Xeon Silver 4514Y 2G, 16C/32T, 16GT/s, 30M Cache, Turbo, HT (150W)\rMemory: 4x 32GB RDIMM, 5600MT/s, Dual Rank\rStorage: 3x 1.92TB SSD SAS, RI, up to 24Gbps 512e 2.5in Hot-Plug, AG Drive\rNetwork: Broadcom 57414 Dual Port 10/25GbE SFP28, OCP NIC 3.0",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r760-/poweredge-r760-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r760-/poweredge-r760-01-500x500.webp",
     "Specifications": {
       "Processor": "Intel Xeon Silver 4514Y 2G, 16C/32T, 16GT/s, 30M Cache, Turbo, HT (150W) DDR5-4400",
       "Motherboard": "R760XA Motherboard",
@@ -1058,7 +1058,7 @@
     "price": "22036",
     "description": "Processor: 2x Intel Xeon Silver 4314 2.4GHz Up to 3.40GHz, 16C/32T, 10.4GT/s, 24M Cache\rMemory: 2 x 16GB =32GB RDIMM, 3200MT/s\rHard Drive: 2 X 2.4TB 10K RPM SAS 12Gbps 512e 2.5in Hot-plug Hard Drive\rChassis Type: 2U Rackmount",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r750xs/poweredge-r750xs-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r750xs/poweredge-r750xs-01-500x500.webp",
     "Specifications": {
       "Processor": "Intel Xeon Silver 4314 2.4GHz Up to 3.40GHz, 16C/32T, 10.4GT/s, 24M Cache, Turbo, HT (135W) DDR4-2666",
       "Motherboard": "PowerEdge R750xs Motherboard with Broadcom 5720 Dual Port 1Gb On-Board LOM",
@@ -1097,7 +1097,7 @@
     "price": "14261",
     "description": "Processor: 2 x Intel Xeon Silver 4310T 2.3G, 10C/20T, 10.4GT/s, 15M Cache, Turbo, HT (105W)\rMemory: 2 x 32GB RDIMM, 3200MT/s, Dual Rank, 16Gb BASE x8\rStorage: 6 x 2.4TB 10K RPM SAS 12G 2.5in Hot-plug Hard Drive\rNetwork: Intel i350 Quad Port 1GbE BASE-T, OCP NIC 3.0",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-r750xs/poweredge-r750xs-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/dell/poweredge-r750xs/poweredge-r750xs-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon Silver 4310T 2.3G, 10C/20T, 10.4GT/s, 15M Cache, Turbo, HT (105W) DDR4-2666",
       "Motherboard": "PowerEdge R750xs Motherboard with Broadcom 5720 Dual Port 1Gb On-Board LOM",
@@ -1136,7 +1136,7 @@
     "price": "34575",
     "description": "Processor: 2 x Intel Xeon-Silver 4310 2.1GHz 12-core 120W Processor\rMemory: HPE 64GB (2 x32GB) Dual Rank x4 DDR4-3200 RAM\rInternal Storage: 3 X HPE 2.4TB SAS HDD\rExpansion Slots: Up to 8 PCIe  slots",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/hpe/proliant-dl380-gen10/proliant-dl380-gen10-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/hpe/proliant-dl380-gen10/proliant-dl380-gen10-01-500x500.jpg",
     "Specifications": {
       "Processor": "2 x Intel Xeon-Silver 4310 2.1GHz 12-core 120W Processor",
       "Memory": "HPE 64GB (2 x32GB) Dual Rank x4 DDR4-3200 CAS-22-22-22 Registered Smart Memory Kit and supports upto 8TB",
@@ -1175,7 +1175,7 @@
     "price": "42221",
     "description": "Processor: 2 x Intel Xeon Silver 4314 2.40GHz, 24M Cache, 16C/32T, Turbo (135W)\rMemory: 2 x 32GB DDR4-3200MHz, Max. 8Tb Supported, 32 Slots RAM\rInternal Storage: 4 x1.2TB SAS 12Gbps 10K RPM HDD\r800W Hot Plug Redundant Power Supply",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/hpe/proliant-dl380-gen-10-plus-intel/proliant-dl380-gen-10-plus-intel-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/hpe/proliant-dl380-gen-10-plus-intel/proliant-dl380-gen-10-plus-intel-01-500x500.webp",
     "Specifications": {
       "Processor": "1 x Intel Xeon Silver 4314 2.40GHz, 24M Cache, 16C/32T, Turbo (105W) MT/s",
       "Memory": "2 x 32GB DDR4-3200MHz, Max. 8Tb Supported, 32 Slots RAM",
@@ -1210,7 +1210,7 @@
     "price": "4993",
     "description": "Processor: \t2 x Intel Xeon Gold 5317 3.0GHz, 18M Cache, 12C/24T, Turbo (150W)\rMemory: 2 x 32GB DDR4-3200MHz RAM\rInternal Storage: 4 x1.2TB SAS 12Gbps 10K RPM HDD\rExpansion Slots: Up to 8 PCIe slots",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/hpe/proliant-dl380-gen-10-plus/proliant-dl380-gen-10-plus-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/hpe/proliant-dl380-gen-10-plus/proliant-dl380-gen-10-plus-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon Gold 5317 3.0GHz, 18M Cache, 12C/24T, Turbo (150W)",
       "Memory": "4 x 32GB DDR4-3200MHz RAM",
@@ -1246,7 +1246,7 @@
     "price": "47504",
     "description": "Processor: 2 x Intel Xeon Gold 6326 3.5GHz, 24M Cache, 16C/32T, Turbo (185W)\rMemory: 4 x 32GB DDR4-3200MHz RAM\rInternal Storage: 4 x2.4TB SAS HDD\rExpansion Slots: Up to 8 PCIe slots",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/hpe/proliant-dl380-gen-10-plus/proliant-dl380-gen-10-plus-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/hpe/proliant-dl380-gen-10-plus/proliant-dl380-gen-10-plus-01-500x500.webp",
     "Specifications": {
       "Processor": "2 x Intel Xeon Gold 6326 3.5GHz, 24M Cache, 16C/32T, Turbo (185W)",
       "Memory": "4 x 32GB DDR4-3200MHz RAM",
@@ -1285,7 +1285,7 @@
     "price": "220000",
     "description": "Processor: 1 x Intel Xeon E-2334 3.4GHz 4-core 65W Processor\rMemory: 1 x HPE 16GB (1x16GB) DDR4-3200 RAM\rInternal Storage: 2x HPE 1TB SATA 6G HDD\rExpansion Slots: Four PCIe slots",
     "category": "server",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/server/hpe/proliant-ml30-gen10-plus/proliant-ml30-gen10-plus-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/server/hpe/proliant-ml30-gen10-plus/proliant-ml30-gen10-plus-01-500x500.webp",
     "Specifications": {
       "Processor": "1 x Intel Xeon E-2334 3.4GHz 4-core 65W Processor",
       "Memory": "1 x HPE 16GB (1x16GB) Single Rank x8 DDR4-3200 CAS-22-22-22 Unbuffered Standard Memory Kit and supports upto 128GB with 4 DIMM Slots",

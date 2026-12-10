@@ -5,7 +5,7 @@
     "price": "3300",
     "description": "Maximum Resolution: 1600 x 900p\rDisplay: LED, 60Hz, 5ms\rPorts: 1x HDMI, 1x VGA\rColor Support: 16.7 million colors with the use of FRC",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigasonic/rda-1705m/rda-1705m-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/gigasonic/rda-1705m/rda-1705m-01-500x500.webp",
     "Specifications": {
       "Display Size": "17 Inch",
       "Display Type": "LED",
@@ -43,7 +43,7 @@
     "price": "4200",
     "description": "Resolution: WQXGA (1440 x 900p)\rDisplay: LED, 60Hz, 5ms\rPorts: 1x HDMI, 1x VGA\rColor Support: 16.7 million colors with the use of FRC",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigasonic/rb-g19s-300cvh/rb-g19s-300cvh-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/gigasonic/rb-g19s-300cvh/rb-g19s-300cvh-01-500x500.webp",
     "Specifications": {
       "Display Size": "19 Inch",
       "Display Type": "LED",
@@ -81,7 +81,7 @@
     "price": "7800",
     "description": "Resolution: 1366 x 768\rDisplay: TN, 60Hz, 5ms\rPorts: HDMI, VGA\rFeatures: ‎VESA Mount",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lenovo/d19-10/d19-10-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lenovo/d19-10/d19-10-001-500x500.webp",
     "Specifications": {
       "Display Size": "18.5 Inch",
       "Display Type": "WLED",
@@ -126,7 +126,7 @@
     "price": "8200",
     "description": "Resolution: 1920 x 1080 FHD \rDisplay: VA, 75Hz, 7ms\rPorts: 1x VGA, 1x HDMI\rFeatures: flicker-free, Low Blue Light, FreeSync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/trendsonic/ts5322/ts5322-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/trendsonic/ts5322/ts5322-001-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 inch",
       "Display Type": "LED",
@@ -173,7 +173,7 @@
     "price": "8200",
     "description": "Resolution: FHD(1920×1080)\rDisplay: VA, 75Hz, 5ms\rPorts: VGA×1, HDMI×1, Audio output x 1\rFeatures: Low Blue Light, VESA wall mount",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm22-l200/dhi-lm22-l200-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/dhi-lm22-l200/dhi-lm22-l200-001-500x500.webp",
     "Specifications": {
       "Display Size": "21.5\"",
       "Display Type": "ELED",
@@ -215,7 +215,7 @@
     "price": "8300",
     "description": "Resolution: HD+ (1600 x 900)\rDisplay: TN, 75Hz, 6ms\rPorts: 1x VGA, 1 x HDMI\rFeatures: VESA Mount Compatible",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/acer/k202qbi/k202qbi-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/acer/k202qbi/k202qbi-01-500x500.webp",
     "Specifications": {
       "Display Size": "19.5 Inch",
       "Display Type": "LED",
@@ -255,7 +255,7 @@
     "price": "7500",
     "description": "Resolution: WXGA (1366 x 768)\rDisplay: TN, 60Hz, 5ms\rPorts: HDMI, VGA, 3.5mm Audio\rFeatures: Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/va1903h/va1903h-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/va1903h/va1903h-01-500x500.webp",
     "Specifications": {
       "Display Size": "19 Inch",
       "Display Type": "LED",
@@ -309,7 +309,7 @@
     "price": "8100",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 60Hz, 6.5ms \rPorts: VGA×1, HDMI×1\rFeatures: Low Blue Light, VESA wall mount",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hikvision/ds-d5022fn10/ds-d5022fn10-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hikvision/ds-d5022fn10/ds-d5022fn10-001-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 inch",
       "Display Type": "E-LED",
@@ -347,7 +347,7 @@
     "price": "8300",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 75Hz\rPorts: HDMI, VGA\rFeatures: Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/xiaomi/v22fab-ra/v22fab-ra-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/xiaomi/v22fab-ra/v22fab-ra-001-500x500.webp",
     "Specifications": {
       "Display Size": "21.45 Inch",
       "Display Type": "LED",
@@ -390,7 +390,7 @@
     "price": "8600",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 5ms\rPorts: 1x HDMI, 1x VGA, 1x DC Power\rFeatures: Antiglare, LED Backlight, 2x 2W SPEAKER",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/walton/wd215i10/wd215i10-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/walton/wd215i10/wd215i10-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.45 Inch",
       "Display Type": "LED",
@@ -437,7 +437,7 @@
     "price": "9200",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 75Hz, 5ms GTG\rPorts: 1x HDMI, 1x VGA, Audio Out\rFeatures: Low Blue Light, Flicker-Free, Built-in Speakers",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/pc-power/pcm22f/pcm22f-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/pc-power/pcm22f/pcm22f-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5\"",
       "Display Type": "LED Backlit Display",
@@ -483,7 +483,7 @@
     "price": "9300",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 75Hz, 5ms GTG\rPorts: 1x HDMI, 1x VGA, Audio Out\rFeatures: Low Blue Light, Flicker-Free, Built-in Speakers",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/pc-power/pcm22s/pcm22s-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/pc-power/pcm22s/pcm22s-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5\"",
       "Display Type": "LED Backlit Display",
@@ -529,7 +529,7 @@
     "price": "9000",
     "description": "Resolution: FHD (1920×1080)\rDisplay: VA, 100Hz, 5ms\rPorts: HDMI, VGA, Audio in, DC\rFeatures: VESA Wall Mount",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/value-top/s22vfr100/s22vfr100-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/value-top/s22vfr100/s22vfr100-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5\"",
       "Display Type": "LED",
@@ -566,7 +566,7 @@
     "price": "9500",
     "description": "Resolution: 1920 x 1080 FHD \rDisplay: VA, 100Hz, 1ms\rPorts: 1x VGA, 1x HDMI\rFeatures: Low Blue Light, FreeSync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/trendsonic/ts5322/ts5322-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/trendsonic/ts5322/ts5322-001-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 inch",
       "Display Type": "LED",
@@ -609,7 +609,7 @@
     "price": "8200",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 6.5ms \rPorts: VGA×1, HDMI×1\rFeatures: Low Blue Light, VESA wall mount",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hikvision/ds-d5022f2-2p2/ds-d5022f2-2p2-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hikvision/ds-d5022f2-2p2/ds-d5022f2-2p2-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 inch",
       "Display Type": "E-LED",
@@ -649,7 +649,7 @@
     "price": "9400",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: 1x HDMI, 1x VGA, 1x DP, 1x type-C, 1x DC Power\rFeatures: Antiglare, LED Backlight, 2x 2W SPEAKER",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/walton/wd215i09/wd215i09-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/walton/wd215i09/wd215i09-001-500x500.webp",
     "Specifications": {
       "Display Size": "21.45 Inch",
       "Display Type": "LED",
@@ -697,7 +697,7 @@
     "price": "9699",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 100Hz, 5ms\rPorts: HDMI, VGA, Audio in, DC\rFeatures: VESA Wall Mount, Built-in Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/value-top/t22if/t22if-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/value-top/t22if/t22if-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5\"",
       "Display Type": "LED",
@@ -736,7 +736,7 @@
     "price": "9700",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 100Hz, 1ms\rPorts: HDMI, VGA, 3.5mm Audio Out\rFeatures: Eye Care, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/va2215-h/va2215-h-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/va2215-h/va2215-h-01-500x500.jpg",
     "Specifications": {
       "Display Size": "22 Inch",
       "Display Type": "FHD",
@@ -790,7 +790,7 @@
     "price": "9700",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 100Hz, 5ms GTG\rPorts: 1x HDMI, 1x VGA\rFeatures: Low Blue Light, Flicker-Free, Built-in Speakers",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/pc-power/pcgm22/pcgm22-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/pc-power/pcgm22/pcgm22-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5\"",
       "Display Type": "LED Backlit Display",
@@ -840,7 +840,7 @@
     "price": "9900",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 100Hz, 4 ms (GtG)\rPorts: HDMI, VGA\rFeatures: Adaptive sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/philips/221v8lb/221v8lb-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/philips/221v8lb/221v8lb-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 inch",
       "Display Type": "LED",
@@ -891,7 +891,7 @@
     "price": "9900",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 100Hz, 4 ms (GtG)\rPorts: HDMI, VGA\rFeatures: Adaptive sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/philips/221v8lb/221v8lb-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/philips/221v8lb/221v8lb-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 inch",
       "Display Type": "LED",
@@ -942,7 +942,7 @@
     "price": "9700",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 100Hz, 1ms\rPorts: 1 x  HDMI 1.4 , 1 x VGA\rFeatures: Eye Care, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/va220-h/va220-h-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/va220-h/va220-h-01-500x500.webp",
     "Specifications": {
       "Display Size": "22 Inch",
       "Display Type": "LED",
@@ -996,7 +996,7 @@
     "price": "11500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 75Hz, 4 ms (GtG)\rPorts: HDMI, VGA, DP\rFeatures: Adaptive sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/philips/222v8la/222v8la-03-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/philips/222v8la/222v8la-03-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 inch",
       "Display Type": "W-LED",
@@ -1049,7 +1049,7 @@
     "price": "9200",
     "description": "Resolution: HD (1600 x 900)\rDisplay: TN, 60Hz, 5ms\rPorts: HDMI, VGA\rFeatures: Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/v20/v20-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/v20/v20-500x500.jpg",
     "Specifications": {
       "Display Size": "19.5\"",
       "Display Type": "TN",
@@ -1085,7 +1085,7 @@
     "price": "17000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 4ms\rPorts: HDMI, VGA, Audio Out\rFeatures: Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/philips/241v8/221v8-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/philips/241v8/221v8-01-500x500.jpg",
     "Specifications": {
       "Display Size": "23.8 Inch",
       "Display Type": "LED",
@@ -1135,7 +1135,7 @@
     "price": "9900",
     "description": "Resolution: HD (1366 x 768 )\rDisplay: TN, 60Hz, 5ms\rPorts: 1 x VGA, 1 x DP \rFeatures: Anti-Glare",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/e1920h/e1920h-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dell/e1920h/e1920h-01-500x500.jpg",
     "Specifications": {
       "Display Size": "18.5 Inch",
       "Display Type": "LED",
@@ -1185,7 +1185,7 @@
     "price": "26500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 165Hz, 1ms MPRT\rPorts: HDMI, DisplayPort, Audio Port\rFeatures: Flicker Free, Low Blue Light, Built-in Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/philips/evnia-24m1n3200za/evnia-24m1n3200za-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/philips/evnia-24m1n3200za/evnia-24m1n3200za-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8 inch",
       "Display Type": "W-LED",
@@ -1244,7 +1244,7 @@
     "price": "9900",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 100Hz, 7ms GTG\rPorts: 1x HDMI, 1x VGA\rFeatures: Low Blue Light, Flicker-Free, Built-in Speakers",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/pc-power/pcgm22wsy/pcgm22wsy-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/pc-power/pcgm22wsy/pcgm22wsy-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5\"",
       "Display Type": "ELED",
@@ -1296,7 +1296,7 @@
     "price": "22000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 4 ms (GtG)\rPorts: HDMI, VGA\rFeatures: Adaptive sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/philips/271v8b/271v8b-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/philips/271v8b/271v8b-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "W-LED",
@@ -1347,7 +1347,7 @@
     "price": "34500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 165Hz, 1ms MPRT\rPorts: HDMI, DisplayPort, Audio Port\rFeatures: AMD FreeSync Premium, Tear-free, Stutter-free, Fluid gaming",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/philips/evnia-24m1n3200za/evnia-24m1n3200za-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/philips/evnia-24m1n3200za/evnia-24m1n3200za-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "W-LED",
@@ -1407,7 +1407,7 @@
     "price": "9900",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 100Hz, 5ms\rPorts: HDMI, VGA, 3.5mm Audio Jack\rBuilt-in Speaker, VESA Mountable, Eye-care",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/pc-power/pcgm22u/pcgm22u-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/pc-power/pcgm22u/pcgm22u-001-500x500.webp",
     "Specifications": {
       "Display Size": "21.5-inch",
       "Display Type": "LED",
@@ -1444,7 +1444,7 @@
     "price": "38500",
     "description": "Resolution: 2k QHD (2560 x 1440)\rDisplay: IPS, 75Hz, 1ms GTG\rPorts: HDMI, DisplayPort, Audio Port\rFeatures: AMD FreeSync, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/philips/325e8/325e8-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/philips/325e8/325e8-01-500x500.webp",
     "Specifications": {
       "Display Size": "31.5 inch",
       "Display Type": "W-LED",
@@ -1497,7 +1497,7 @@
     "price": "9500",
     "description": "Resolution: HD (1,366 x 768)\rDisplay: TN, 60Hz, 5ms GTG\rPorts: VGA, HDMI\rFeatures: Eye saver Mode, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/samsung/ls19a330nhwxxl/ls19a330nhwxxl-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/samsung/ls19a330nhwxxl/ls19a330nhwxxl-01-500x500.webp",
     "Specifications": {
       "Display Size": "19 Inch",
       "Display Type": "LED",
@@ -1546,7 +1546,7 @@
     "price": "40500",
     "description": "Resolution: 4k UHD (3840x2160)\rDisplay: IPS, 60Hz, 4ms GTG\rPorts: HDMI, DisplayPort, Audio Port\rFeatures: Flicker-free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/philips/27e1n1800a/27e1n1800a-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/philips/27e1n1800a/27e1n1800a-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "W-LED",
@@ -1601,7 +1601,7 @@
     "price": "9999",
     "description": "Resolution: 1600 x 900 HD+\rDisplay: TN, 60Hz, 5ms\rPorts: VGA. DP\rFeatures: Low Blue Light, Anti Glare",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/e2020h/e2020h-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dell/e2020h/e2020h-01-500x500.webp",
     "Specifications": {
       "Display Size": "19.5 inches",
       "Display Type": "LED",
@@ -1652,7 +1652,7 @@
     "price": "8990",
     "description": "Resolution: 1366 X 768\rDisplay: TN, 60Hz, 5ms\rPorts: D-Sub, Audio Output\rFeatures: Dynamic Action Sync, Flicker Free, Reader Mode",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/20mk400h-b/20mk400h-b-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/20mk400h-b/20mk400h-b-500x500.jpg",
     "Specifications": {
       "Display Size": "19.5\" / 49.4cm",
       "Display Type": "LED",
@@ -1690,7 +1690,7 @@
     "price": "40900",
     "description": "Resolution: 2k QHD (2560 x 1440)\rDisplay: IPS, 180Hz, 1ms GTG\rPorts: HDMI, DisplayPort, Audio Port\rFeatures: Flicker free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/philips/evnia-27m2n5500/evnia-27m2n5500-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/philips/evnia-27m2n5500/evnia-27m2n5500-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "W-LED",
@@ -1746,7 +1746,7 @@
     "price": "90000",
     "description": "Resolution: 4k UHD (3840x2160)\rDisplay: IPS, 60Hz, 4ms GTG\rPorts: HDMI, DisplayPort, Audio Port\rFeatures: Flicker-free, Low Blue Light, AMD FreeSync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/philips/27e2f7901/27e2f7901-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/philips/27e2f7901/27e2f7901-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "W-LED",
@@ -1804,7 +1804,7 @@
     "price": "10000",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 100Hz, 5ms\rPorts: HDMI, VGA, Audio in, DC\rFeatures: VESA Wall Mount, Built-in Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/value-top/s22ifr100w/s22ifr100w-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/value-top/s22ifr100w/s22ifr100w-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5\"",
       "Display Type": "LED",
@@ -1843,7 +1843,7 @@
     "price": "10000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 75Hz, 5ms (GtG at Faster)\rPorts: 1x  HDMI, 1x D-Sub\rFeatures: AMD Free Sync, Smart Energy Saving, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/22mp400-b/lg-22mp400-b-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/22mp400-b/lg-22mp400-b-01-500x500.jpg",
     "Specifications": {
       "Display Size": "22 Inch",
       "Display Type": "LED",
@@ -1892,7 +1892,7 @@
     "price": "9900",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 100Hz, 1ms\rPorts: 1x HDMI, 1x VGA, 1x Audio Out\rFeatures: Anti-Flicker Technology",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/mp223/mp223-06-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/mp223/mp223-06-500x500.webp",
     "Specifications": {
       "Display Size": "21.45 inch",
       "Display Type": "LED",
@@ -1932,7 +1932,7 @@
     "price": "10200",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 100Hz, OD 4ms\rPorts: 1x HDMI, 1x VGA\rFeatures: Built-in 2x 1W Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/lm22-b201s/lm22-b201s-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/lm22-b201s/lm22-b201s-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.45\"",
       "Display Type": "LED Backlit Display",
@@ -1976,7 +1976,7 @@
     "price": "10200",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 4ms (GTG)\rPorts: VGA×1, HDMI×1\rFeatures: Low Blue Light, Flicker-Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm22-b201sw/dhi-lm22-b201sw-03-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/dhi-lm22-b201sw/dhi-lm22-b201sw-03-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 Inch",
       "Display Type": "IPS",
@@ -2014,7 +2014,7 @@
     "price": "10200",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 100Hz, 5ms\rPorts: 1x HDMI, 1x VGA, 1x Audio Out\rFeatures: Low Blue Light, VESA wall mount",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm22-c201p/dhi-lm22-c201p-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/dhi-lm22-c201p/dhi-lm22-c201p-001-500x500.webp",
     "Specifications": {
       "Display Size": "21.5\"",
       "Display Type": "E-LED Backlit Display",
@@ -2058,7 +2058,7 @@
     "price": "10200",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 100Hz, 5ms\rPorts: 1x HDMI, 1x VGA, 1x Audio Out\rFeatures: Low Blue Light, VESA wall mount",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm22-c201pl/dhi-lm22-c201pl-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/dhi-lm22-c201pl/dhi-lm22-c201pl-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5\"",
       "Display Type": "E-LED Backlit Display",
@@ -2102,7 +2102,7 @@
     "price": "9900",
     "description": "Resolution: HD (1600 x 900)\rDisplay: TN, 60Hz, 5ms\rPorts: HDMI, VGA\rFeatures: Anti-glare",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/P204v/P204v-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/P204v/P204v-500x500.jpg",
     "Specifications": {
       "Display Size": "19.5 Inch",
       "Display Type": "LED",
@@ -2152,7 +2152,7 @@
     "price": "9500",
     "description": "Resolution: 1600 x 900 HD+\rDisplay: TN, 60Hz, 5ms\rPorts: VGA. HDMI\rFeatures: LED-backlit LCD monitor",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/d2020h/d2020h-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dell/d2020h/d2020h-01-500x500.webp",
     "Specifications": {
       "Display Size": "19.5 inches",
       "Display Type": "LED",
@@ -2198,7 +2198,7 @@
     "price": "10800",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 1ms\rPorts: 1x HDMI, 1x VGA, 1x Audio Out\rFeatures: Anti-Flicker Technology, EYE-Q Check",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/pro-mp225/pro-mp225-04-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/pro-mp225/pro-mp225-04-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 inch",
       "Display Type": "LED",
@@ -2248,7 +2248,7 @@
     "price": "10800",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 60Hz, 7ms GtG\rPorts: HDMI, VGA\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/p22va-g4/p22va-g4-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/p22va-g4/p22va-g4-01-500x500.jpg",
     "Specifications": {
       "Display Size": "21.5\"",
       "Display Type": "VA",
@@ -2286,7 +2286,7 @@
     "price": "10700",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 1ms (GTG)\rPorts: VGA×1, HDMI×1\rFeatures: Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm22-b201dw/dhi-lm22-b201dw-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/dhi-lm22-b201dw/dhi-lm22-b201dw-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 Inch",
       "Display Type": "LED",
@@ -2324,7 +2324,7 @@
     "price": "10500",
     "description": "Resolution: FHD (1920 x 1080 pixels)\rDisplay: IPS, 100Hz, 1ms\rPorts: HDMI, VGA, 3.5mm Audio Out\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/va2209-h-100hz/va2209-h-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/va2209-h-100hz/va2209-h-01-500x500.webp",
     "Specifications": {
       "Display Size": "22 inch",
       "Display Type": "LED",
@@ -2376,7 +2376,7 @@
     "price": "11400",
     "description": "Resolution: Full HD (1920 x 1080)\rDisplay: IPS, 100Hz, 6ms\rPorts: 1x HDMI, 1x Display Port\rFeatures: Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/xiaomi/redmi-1a-100hz/redmi-1a-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/xiaomi/redmi-1a-100hz/redmi-1a-500x500.webp",
     "Specifications": {
       "Display Size": "23.8-Inch",
       "Display Type": "LED",
@@ -2418,7 +2418,7 @@
     "price": "12200",
     "description": "22\" FHD (1920 x 1080) IPS,100Hz Display\rSuperClear IPS panel\rFrameless bezel & stylish stand\rFlicker-Free & Blue Light Filter",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/vx2276-sh/vx2276-sh-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/vx2276-sh/vx2276-sh-01-500x500.jpg",
     "Specifications": {
       "Display Size": "22 Inch",
       "Display Type": "FHD",
@@ -2470,7 +2470,7 @@
     "price": "12700",
     "description": "Resolution: Full HD (1920x1080)\rDisplay: IPS, 60Hz, 5ms\rPorts: 1x VGA, 2x HDMI, Built-in Speaker\rFeatures: Eye Care, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/gw2283/gw2283-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/benq/gw2283/gw2283-500x500.jpg",
     "Specifications": {
       "Display Size": "21.5 Inch",
       "Display Type": "LED",
@@ -2524,7 +2524,7 @@
     "price": "12600",
     "description": "Resolution: FHD (1920x1080)\rDisplay: IPS, 60Hz, 5ms\rPorts: HDMI, D-Sub, Audio Jack\rFeatures: Free Sync, Anti-glare",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/22mk430h-b/22mk430h-b-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/22mk430h-b/22mk430h-b-500x500.jpg",
     "Specifications": {
       "Display Size": "22 inch",
       "Panel Type": "IPS",
@@ -2575,7 +2575,7 @@
     "price": "13200",
     "description": "Resolution: Full HD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms (GTG)\rPorts: 1x HDMI,1x D-Sub\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/samsung/ls22c310eaw/ls22c310eaw-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/samsung/ls22c310eaw/ls22c310eaw-01-500x500.webp",
     "Specifications": {
       "Display Size": "22 Inch",
       "Display Type": "LED",
@@ -2625,7 +2625,7 @@
     "price": "13500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 1ms MPRT\rPorts: HDMI(v1.4) x 1, 1x 3.5mm Headphone Jack\rFeatures: Low Blue Light, Flicker-free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vy229he/vy229he-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/vy229he/vy229he-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.45-inch",
       "Display Type": "LED",
@@ -2675,7 +2675,7 @@
     "price": "12000",
     "description": "Resolution: FHD (1920x1080)\rDisplay: IPS, 75Hz, 5ms GTG\rPorts: VGA, HDMI\rFeatures: Eye saver Mode, Flicker Free, FreeSync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/samsung/ls22c310eaw/ls22c310eaw-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/samsung/ls22c310eaw/ls22c310eaw-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 Inch",
       "Display Type": "LED",
@@ -2726,7 +2726,7 @@
     "price": "12500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: HDMI, VGA\rFeatures: Free Sync, Low Blue Light, Anti-glare",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/m22f/m22f-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/m22f/m22f-500x500.jpg",
     "Specifications": {
       "Display Size": "21.5 Inch",
       "Display Type": "FHD LED",
@@ -2779,7 +2779,7 @@
     "price": "12500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 60Hz, 5ms GTG\rPorts: HDMI, VGA\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/e2223hn/e2223hn-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dell/e2223hn/e2223hn-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 inch",
       "Display Type": "LED-backlit LCD monitor",
@@ -2829,7 +2829,7 @@
     "price": "14000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 1ms MPRT\rPorts:  1 x HDMI(v1.4) , 1 x VGA, 1x Earphone Jack\rFeatures: Low Blue Light, Flicker Free, Long-lasting antibacterial treatment",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vy229hf/vy229hf-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/vy229hf/vy229hf-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.45 inch",
       "Display Type": "LED",
@@ -2878,7 +2878,7 @@
     "price": "13499",
     "description": "Resolution: Full HD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: HDMI, VGA, 3.5mm Audio Out\rFeatures: Free Sync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/22mk600m-b/22mk600m-b-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/22mk600m-b/22mk600m-b-001-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 inch",
       "Panel Type": "IPS",
@@ -2926,7 +2926,7 @@
     "price": "14200",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 100Hz, 5ms\rPorts: HDMI, VGA, Audio in, DC\rFeatures: VESA Wall Mount, Built-in Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/value-top/s24ifr100w/s24ifr100w-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/value-top/s24ifr100w/s24ifr100w-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8”",
       "Display Type": "LED",
@@ -2970,7 +2970,7 @@
     "price": "13500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 60Hz, 5ms\rPorts: HDMI, DP, VGA\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/p22h-g4/p22h-g4-001-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/p22h-g4/p22h-g4-001-500x500.jpg",
     "Specifications": {
       "Display Size": "21.5 INch",
       "Display Type": "FHD LED",
@@ -3021,7 +3021,7 @@
     "price": "14300",
     "description": "Resolution: Full HD (1920 x 1080)\rDisplay: VA, 165Hz, 1ms\rPorts: 1x HDMI, 1x DP, 1x Audio jack\rFeatures: Adaptive-Sync, low blue light mode",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/xiaomi/redmi-g24/redmi-g24-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/xiaomi/redmi-g24/redmi-g24-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8 Inch",
       "Display Type": "LCD",
@@ -3065,7 +3065,7 @@
     "price": "15500",
     "description": "Resolution: Full HD(1920x1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: HDMI, VGA, 3.5mm Audio Out, PC Audio Input\rFeatures: Eye Care, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/va229hr/va229hr-1-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/va229hr/va229hr-1-500x500.jpg",
     "Specifications": {
       "Display Size": "21.5\"(54.6cm)",
       "Display Type": "Wide Screen",
@@ -3126,7 +3126,7 @@
     "price": "15500",
     "description": "Resolution: Full HD (1920*1080 pixels)\rDisplay: IPS, 75Hz, 5ms (G to G)\rPorts: 1x HDMI, 2x USB, 1x Type-C, Audio out\rFeatures: Wireless Charging Station, Low Bluelight",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/walton/wd238i12/wd238i12-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/walton/wd238i12/wd238i12-500x500.webp",
     "Specifications": {
       "Display Size": "23.8\" (60.452cm)",
       "Display Type": "LED Backlit Display",
@@ -3175,7 +3175,7 @@
     "price": "15500",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS LCD, 75Hz\rPorts: 1xHDMI1.4, 1xVGA\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/huawei/mateview-ssn-24bz-se/mateview-ssn-24bz-se-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/huawei/mateview-ssn-24bz-se/mateview-ssn-24bz-se-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8 inches",
       "Panel Type": "IPS LCD",
@@ -3219,7 +3219,7 @@
     "price": "15800",
     "description": "Resolution: FHD (1920x1080)\rDisplay: IPS, 60Hz, 5ms\rPorts: HDMI, VGA, 2x USB 3.2 Gen 1 Type-A\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/be229qlbh/be229qlbh-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/be229qlbh/be229qlbh-01-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 Inch",
       "Display Type": "LED",
@@ -3279,7 +3279,7 @@
     "price": "16350",
     "description": "Resolution: 23.8\" FHD (1920x1080)\rDisplay: IPS, 75Hz, 5ms (G to G)\rPorts: 2x HDMI, 1x VGA, 1x DP, 4x USB , Audio out\rFeatures: Flicker Free, Low Bluelight, HDR",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/walton/wd238i11/wd238i11-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/walton/wd238i11/wd238i11-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8\" (60.452cm)",
       "Display Type": "LED Backlit Display",
@@ -3330,7 +3330,7 @@
     "price": "16000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 4ms \rPorts: 2 x HDMI, 1 x VGA\rFeatures:  Anti-blue light design, VESA wall mounting",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/lm24-b201s/lm24-b201s-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/lm24-b201s/lm24-b201s-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8\"",
       "Display Type": "LED",
@@ -3370,7 +3370,7 @@
     "price": "16500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 50-60Hz, 4ms\rPorts: HDMI, Display Port\rFeatures: Anti-blue light design, VESA wall mounting",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm24-b201s-b3/dhi-lm24-b201s-b3-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/dhi-lm24-b201s-b3/dhi-lm24-b201s-b3-01-500x500.webp",
     "Specifications": {
       "Display Size": "24\"",
       "Display Type": "LED",
@@ -3409,7 +3409,7 @@
     "price": "16500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 3ms\rPorts: 1x DisplayPort, 1x HDMI 2.0\rFeatures: Borderless Design",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/xiaomi/redmi-a27/redmi-a27-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/xiaomi/redmi-a27/redmi-a27-01-500x500.webp",
     "Specifications": {
       "Display Size": "27-inch",
       "Display Type": "LED",
@@ -3448,7 +3448,7 @@
     "price": "15999",
     "description": "Resolution: Full HD (1920 x 1080)\rDisplay: IPS, 100Hz, 6ms\rPorts: 1x HDMI, 1x DisplayPort\rFeatures: Borderless Design",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/xiaomi/p27fbb-ra/p27fbb-ra-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/xiaomi/p27fbb-ra/p27fbb-ra-01-500x500.webp",
     "Specifications": {
       "Display Size": "27-inch",
       "Display Type": "LED",
@@ -3485,7 +3485,7 @@
     "price": "16000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 1ms (MPRT) / 4ms (GTG)\rPorts: 1x HDMI (1.4b), 1x 1x DP (1.2a), 1x Headphone-out\rFeatures: Built-in Speakers, VESA Mount Support, Eye-Q Check",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/pro-mp243x/pro-mp243x-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/pro-mp243x/pro-mp243x-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8\"",
       "Display Type": "LED",
@@ -3539,7 +3539,7 @@
     "price": "17500",
     "description": "Resolution: FHD(1920×1080)\rDisplay: IPS, 100Hz, 7ms\rPorts: VGA×1, HDMI×1, DPx1, Audio output x 1\rFeatures: Low Blue Light, VESA wall mount",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm24-b201e/dhi-lm24-b201e-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/dhi-lm24-b201e/dhi-lm24-b201e-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8\"",
       "Display Type": "E-LED",
@@ -3588,7 +3588,7 @@
     "price": "18100",
     "description": "Resolution: FHD (1920x1080)\rDisplay: VA, 60Hz, 5ms(GTG)\rPorts: HDMI, VGA\rFeatures: Flicker Free, Low Blue Light, Anti Glare",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vp247hae/vp247hae-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/vp247hae/vp247hae-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.6 Inch",
       "Display Type": "LED",
@@ -3640,7 +3640,7 @@
     "price": "17800",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: HDMI, VGA, DP\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/va229qsb/va229qsb-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/va229qsb/va229qsb-01-500x500.jpg",
     "Specifications": {
       "Display Size": "21.5 Inch",
       "Display Type": "LED",
@@ -3699,7 +3699,7 @@
     "price": "17600",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 1ms (MPRT) / 4ms (GTG)\rPorts: 1x HDMI (1.4b), 1x D-Sub (VGA), 1x Lin-in, 1x Headphone-out\rFeatures: Built-in Speakers, Anti-Flicker, VESA Mount Support",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/mp251/pro-mp251-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/mp251/pro-mp251-01-500x500.webp",
     "Specifications": {
       "Display Size": "24.5\"",
       "Display Type": "LED",
@@ -3754,7 +3754,7 @@
     "price": "17900",
     "description": "Resolution: Full HD (1920 x 1080)\rDisplay: VA, 75Hz, 4ms (GTG)\rPorts: 1x HDMI,1x D-Sub\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/samsung/ls24c360eaw/ls24c360eaw-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/samsung/ls24c360eaw/ls24c360eaw-01-500x500.webp",
     "Specifications": {
       "Display Size": "24 Inch",
       "Display Type": "LED",
@@ -3805,7 +3805,7 @@
     "price": "18000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: 1x HDMI, 1 x DisplayPort, 1x VGA\rFeatures: Anti-glare, Low Blue Light, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/p24h-g5/p24h-g5-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/p24h-g5/p24h-g5-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8-inch",
       "Display Type": "LED",
@@ -3855,7 +3855,7 @@
     "price": "18000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 60Hz, 5ms\rPorts: DisplayPort, HDMI, VGA\rFeatures: Dual 2W speakers, VESA mountable",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/24mh/24mh-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/24mh/24mh-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8 Inch",
       "Display Type": "LED",
@@ -3904,7 +3904,7 @@
     "price": "18500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 1ms MPRT\rPorts: HDMI(v1.4) x 1\rFeatures: Low Blue Light, Flicker-free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vz24ehf/vz24ehf-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/vz24ehf/vz24ehf-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8-inch",
       "Display Type": "LED",
@@ -3953,7 +3953,7 @@
     "price": "18799",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 1ms (MPRT)\rPorts: HDMI, VGA, 3.5mm Audio Out\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/va2432-h/va2432-h-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/va2432-h/va2432-h-500x500.jpg",
     "Specifications": {
       "Display Size": "24 Inch",
       "Display Type": "LED",
@@ -4007,7 +4007,7 @@
     "price": "17500",
     "description": "Resolution: FHD (1920x1080)\rDisplay: IPS, 60Hz, 5ms\rPorts: HDMI, VGA, Audio Port\rFeatures: Eye Care, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/gw2480/gw2480-001-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/benq/gw2480/gw2480-001-500x500.jpg",
     "Specifications": {
       "Display Size": "23.8 Inch",
       "Display Type": "LED",
@@ -4061,7 +4061,7 @@
     "price": "19000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 4ms\rPorts: HDMI + VGA+ Audio in/out\rFeatures: Free Sync, Flicker Free, BlueLight Shield technology",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/acer/ha240y/ha240y-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/acer/ha240y/ha240y-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8-Inch",
       "Display Type": "LED",
@@ -4102,7 +4102,7 @@
     "price": "19400",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 1ms MPRT\rPorts: HDMI(v1.4) x 1\rFeatures: Low Blue Light, Flicker-free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/va24ehf/va24ehf-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/va24ehf/va24ehf-01-500x500.webp",
     "Specifications": {
       "Display Size": "24-inch",
       "Display Type": "LED",
@@ -4147,7 +4147,7 @@
     "price": "18000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 4ms\rPorts: HDMI, Audio Out\rFeatures: Free Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/s2421hn/s2421hn-1-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dell/s2421hn/s2421hn-1-500x500.jpg",
     "Specifications": {
       "Display Size": "24\" (23.8\" Diagonal and Viewable Size)",
       "Display Type": "Full HD",
@@ -4201,7 +4201,7 @@
     "price": "19000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: 1x HDMI, 1x DP, 4x USB-A, USB-B\rFeatures: Anti-glare, HP Eye Ease",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/e22-g5/e22-g5-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/e22-g5/e22-g5-500x500.webp",
     "Specifications": {
       "Display Size": "21.5\"",
       "Display Type": "IPS",
@@ -4246,7 +4246,7 @@
     "price": "19000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 5ms (GtG at Faster)\rPorts: 1x HDMI,D-Sub, Headphone Out\rFeatures: AMD FreeSync, Reader Mode & Flicker Safe",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/24mr400-b/24mr400-b-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/24mr400-b/24mr400-b-01-500x500.webp",
     "Specifications": {
       "Display Size": "24\"",
       "Display Type": "LED",
@@ -4284,7 +4284,7 @@
     "price": "18699",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 165Hz, 1ms \rPorts: 1 x HDMI, 1 x DP, 1 x headphone\rFeatures: Adaptive-Sync, low blue light mode",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/xiaomi/redmi-g27/xiaomi-redmi-g27-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/xiaomi/redmi-g27/xiaomi-redmi-g27-01-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "FHD",
@@ -4326,7 +4326,7 @@
     "price": "19300",
     "description": "Resolution: FHD (1920×1080)\rDisplay: VA, 180Hz, 1ms\rPorts: HDMI, DP, Audio Out, DC, USB\rFeatures: VESA Wall Mount, Built-in Speaker, Curved",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/value-top/rz24vfr180/rz24vfr180-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/value-top/rz24vfr180/rz24vfr180-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8\"",
       "Display Type": "LED Backlit Display",
@@ -4370,7 +4370,7 @@
     "price": "19000",
     "description": "Resolution: FHD (1920 x 1080), 100 x 100mm VESA\rDisplay: IPS, 100Hz, 1ms (MPRT) / 4ms (GTG)\rPorts: 1x HDMI, 1x D-Sub (VGA), 1x Audio-out\rFeatures: FreeSync, Anti-Flicker, Less Blue Light, 2x 2W Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/pro-mp251p/pro-mp251p-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/pro-mp251p/pro-mp251p-01-500x500.webp",
     "Specifications": {
       "Display Size": "24.5 inch",
       "Display Type": "LED",
@@ -4428,7 +4428,7 @@
     "price": "17500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: HDMI, VGA\rFeatures: Free Sync, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/m24f/m24f-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/m24f/m24f-500x500.jpg",
     "Specifications": {
       "Display Size": "23.8 Inch",
       "Display Type": "FHD LED",
@@ -4478,7 +4478,7 @@
     "price": "19500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms GtG\rPorts: HDMI, VGA, Audio port\rFeatures: Low blue light, AMD FreeSync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/m24fwa/m24fwa-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/m24fwa/m24fwa-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8-inch",
       "Panel Type": "IPS",
@@ -4527,7 +4527,7 @@
     "price": "20250",
     "description": "Resolution: FHD (1920x1080)\rDisplay: VA, 60Hz, 5ms\rPorts: HDMI, VGA\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/va249he/va249he-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/va249he/va249he-500x500.jpg",
     "Specifications": {
       "Display Size": "23.8 Inch",
       "Display Type": "LED",
@@ -4579,7 +4579,7 @@
     "price": "20500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 1ms\rPorts: 1 x HDMI, 1 x Display Port , 1 x Audio Out\rFeatures: Eye Care, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/va2432-mhd/va2432-mhd-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/va2432-mhd/va2432-mhd-01-500x500.webp",
     "Specifications": {
       "Display Size": "24\"",
       "Display Type": "LED",
@@ -4628,7 +4628,7 @@
     "price": "21000",
     "description": "Resolution: QHD 2K (2560×1440)\rDisplay: IPS, 100Hz, 6ms (GTG)\rPorts: HDMI x1, DisplayPort x1\rFeatures: Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/xiaomi/redmi-a27q/redmi-a27q-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/xiaomi/redmi-a27q/redmi-a27q-01-500x500.webp",
     "Specifications": {
       "Display Size": "27-Inch",
       "Panel Type": "IPS",
@@ -4673,7 +4673,7 @@
     "price": "21500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 1ms (MPRT)\rPorts: 1 x HDMI, 1 x  VGA, 1 x 3.5mm Audio Out\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/va2432-h-w/va2432-h-w-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/va2432-h-w/va2432-h-w-01-500x500.webp",
     "Specifications": {
       "Display Size": "24\"",
       "Display Type": "LED",
@@ -4726,7 +4726,7 @@
     "price": "22400",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 4ms\rPorts: 1x HDMI 1.4, 1x VGA 1x Audio Out\rFeatures: Low Blue Light, AMD Freesync, Built-in Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lenovo/l27i-40/l27i-40-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lenovo/l27i-40/l27i-40-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "WLED",
@@ -4781,7 +4781,7 @@
     "price": "22500",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 165Hz, 1ms\rPorts: HDMI, VGA, DVI, DP, Audio in, DC\rFeatures: AMD FreeSync, Nvidia G-Sync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/value-top/t27ifr165/t27ifr165-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/value-top/t27ifr165/t27ifr165-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "LED Backlit Display",
@@ -4823,7 +4823,7 @@
     "price": "22500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 60Hz, 8 ms ; 5 ms \rPorts:  VGA, Display Port\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/e2423h/e2423h-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dell/e2423h/e2423h-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8 inch",
       "Display Type": "LED",
@@ -4869,7 +4869,7 @@
     "price": "22000",
     "description": "Resolution: FHD(1920×1080)\rDisplay: IPS, 100Hz, 7ms\rPorts: VGA×1, HDMI×1, DPx1, Audio output x 1\rFeatures: Low Blue Light, VESA wall mount",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm24-b201e/dhi-lm24-b201e-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/dhi-lm24-b201e/dhi-lm24-b201e-01-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "E-LED",
@@ -4918,7 +4918,7 @@
     "price": "23300",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 5ms (GtG at Faster)\rPorts: 1x HDMI, 1x DP, Headphone Out\rFeatures: AMD FreeSync, Reader Mode & Flicker Safe",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/24mr400-b/24mr400-b-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/24mr400-b/24mr400-b-01-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "LED",
@@ -4954,7 +4954,7 @@
     "price": "23300",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 1ms (MPRT) / 4ms (GTG)\rPorts: 1x DisplayPort, 1x HDMI, 1x D-Sub, 1x Audio Ports\rFeatures: Anti-Flicker, Less Blue Light, VESA Mountable",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/pro-mp273aw/pro-mp273aw-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/pro-mp273aw/pro-mp273aw-001-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "LED",
@@ -5004,7 +5004,7 @@
     "price": "23500",
     "description": "Resolution: FHD (1920 x 1080), 75 x 75mm VESA\rDisplay: IPS, 100Hz, 1ms (MPRT) / 4ms (GTG)\rPorts: 1x HDMI, 1x DisplayPort, 1x D-Sub (VGA),1x Audio-out\rFeatures: Anti-Flicker, Less Blue Light, 2x 3W Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/pro-mp273a/pro-mp273a-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/pro-mp273a/pro-mp273a-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "LED",
@@ -5060,7 +5060,7 @@
     "price": "24200",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 100Hz, 1ms MPRT\rPorts: HDMI(v1.4) x 1\rFeatures: Low Blue Light, Flicker-free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vz24ehf/vz24ehf-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/vz24ehf/vz24ehf-01-500x500.webp",
     "Specifications": {
       "Display Size": "27-inch",
       "Display Type": "LED",
@@ -5109,7 +5109,7 @@
     "price": "22999",
     "description": "Resolution: FHD (1920x1080)\rDisplay: IPS, 60Hz, 5ms\rPorts: HDMI, DP, Audio Out, D-sub\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/gw2480t/gw2480t-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/benq/gw2480t/gw2480t-01-500x500.jpg",
     "Specifications": {
       "Display Size": "23.8 Inch",
       "Display Type": "LED",
@@ -5168,7 +5168,7 @@
     "price": "25300",
     "description": "Resolution: FHD (1920x1080)\rDisplay: IPS, 75Hz, 5ms(GTG)\rPorts: HDMI, VGA, DP, USB, Earphone Jack\rFeatures: Flicker Free, Low Blue Light, Eye Care+ Technology",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/va24eqsb/va24eqsb-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/va24eqsb/va24eqsb-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8",
       "Display Type": "LED",
@@ -5224,7 +5224,7 @@
     "price": "25500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 1ms (GtG)\rPorts: 1 x HDMI, 1 x DP, 1 x D-Sub\rFeatures: AMD FreeSync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/24mp60g/ultragear-24mp60g-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/24mp60g/ultragear-24mp60g-500x500.webp",
     "Specifications": {
       "Display Size": "24\"",
       "Display Type": "LCD",
@@ -5275,7 +5275,7 @@
     "price": "25500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 144Hz, 1ms (GtG)\rPorts: 1 x HDMI, 1 x DP, 1 x 3.5mm jack\rFeatures: Free Sync, Low Blue Light, HDR10",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/24gn60r/24gn60r-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/24gn60r/24gn60r-500x500.webp",
     "Specifications": {
       "Display Size": "23.8\"",
       "Display Type": "LED",
@@ -5327,7 +5327,7 @@
     "price": "26500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 144Hz, 0.5 ms (MPRT)\rPorts: 1x HDMI, 1x DP, 1 x Audio Out (3.5 mm)\rFeatures: AMD Free Sync, Eye Care, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lenovo/g24-20/g24-20-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lenovo/g24-20/g24-20-01-500x500.jpg",
     "Specifications": {
       "Display Size": "23.8 Inch",
       "Display Type": "WLED",
@@ -5374,7 +5374,7 @@
     "price": "24800",
     "description": "Resolution: FHD 1920 x 1080 \rDisplay: IPS, 165Hz/OC 180Hz, 1ms MPRT\rPorts: 2x HDMI, 1x DP, 3x USB, 1x Audio\rFeatures: HDR ready, Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigabyte/g24f-2/g24f-2-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/gigabyte/g24f-2/g24f-2-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8 Inch",
       "Display Type": "LED",
@@ -5429,7 +5429,7 @@
     "price": "26500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 180Hz, 1ms (GTG)\rPorts: DisplayPort 1.2 x 1, HDMI(v2.0) x 2, 1 x audio jack\rFeatures: AMD FreeSync Premium, Low Blue Light, Flicker-free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vg249q3a/tuf-gaming-vg249q3a-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/vg249q3a/tuf-gaming-vg249q3a-500x500.webp",
     "Specifications": {
       "Display Size": "24-inch",
       "Display Type": "LED",
@@ -5474,7 +5474,7 @@
     "price": "24500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 165Hz, 1ms GTG\rPorts: 1 x DisplayPort, 1 x HDMI, 1 x Audio Jack\rFeatures: AMD FreeSync, Low Blue Light, Adaptive Sync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/omen-24/omen-24-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/omen-24/omen-24-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8 Inch",
       "Display Type": "LED",
@@ -5529,7 +5529,7 @@
     "price": "25900",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: Rapid IPS, 180Hz, 1ms GtG\rPorts: 2x HDMI, 1x DisplayPort, 1 x Headphone Out\rFeatures: AMD FreeSync, Night Vision, Less Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/g255f/g255f-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/g255f/g255f-01-500x500.webp",
     "Specifications": {
       "Display Size": "24.5” (62.2cm)",
       "Display Type": "LED",
@@ -5579,7 +5579,7 @@
     "price": "26000",
     "description": "Resolution: Full HD (1920 x 1080)\rDisplay: IPS, 60Hz, 5ms\rPorts: HDMI, VGA, Audio Out, USB, DP\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/p2422h/p2422h-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dell/p2422h/p2422h-01-500x500.jpg",
     "Specifications": {
       "Display Size": "24\"",
       "Display Type": "LED-backlit LCD monitor",
@@ -5635,7 +5635,7 @@
     "price": "25300",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: 1x HDMI, 1x DP, 4x USB-A, USB-B\rFeatures: Anti-glare, HP Eye Ease",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/e22-g5-23-8/e22-g5-23-8-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/e22-g5-23-8/e22-g5-23-8-500x500.webp",
     "Specifications": {
       "Display Size": "23.8\"",
       "Display Type": "IPS",
@@ -5680,7 +5680,7 @@
     "price": "26600",
     "description": "Resolution: Full HD (1920 x 1080)\rDisplay: IPS, 100Hz, 1ms\rPorts: HDMI, USB Type-C, 3.5mm Jack\rFeatures: Flicker Free, Low Blue Light, HDR",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/modern-md2412pw/modern-md2412pw-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/modern-md2412pw/modern-md2412pw-001-500x500.webp",
     "Specifications": {
       "Display Size": "23.8 Inch",
       "Display Type": "LED",
@@ -5733,7 +5733,7 @@
     "price": "27300",
     "description": "Resolution: 2K QHD (2560x1440)\rDisplay: 23.8\", IPS, 75Hz, Anti-glare, 99% sRGB\rPorts: 1xHDMI1.4, 1xVGA\rFeatures: Low Blue Light, AMD FreeSync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lenovo/l24q-35/l24q-35-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lenovo/l24q-35/l24q-35-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8 inch",
       "Display Type": "WLED",
@@ -5784,7 +5784,7 @@
     "price": "27300",
     "description": "Resolution: FHD (1920x1080)\rDisplay: VA, 165Hz, 1ms (MPRT)\rPorts: 2x HDMI 2.0, 1x DP1.4, 1x Audio Out\rFeatures: Low Blue Light, AMD FreeSync, Built-in Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lenovo/g27-30/g27-30-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lenovo/g27-30/g27-30-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "WLED",
@@ -5840,7 +5840,7 @@
     "price": "26299",
     "description": "Resolution: FHD (1920x1080)\rDisplay: IPS, 60Hz, 5ms\rPorts: HDMI, DP, Audio Out\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/gw2780/gw2780-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/benq/gw2780/gw2780-001-500x500.webp",
     "Specifications": {
       "Display Size": "27 Inch",
       "Display Type": "LED",
@@ -5895,7 +5895,7 @@
     "price": "26000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 4ms\rPorts: HDMI, Audio line-out\rFeatures: AMD FreeSync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/s2721hn/s2721hn-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dell/s2721hn/s2721hn-01-500x500.jpg",
     "Specifications": {
       "Display Size": "27 inches",
       "Display Type": "Full HD",
@@ -5948,7 +5948,7 @@
     "price": "27000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: HDMI, DP, Audio Out\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/gw2485tc/gw2485tc-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/benq/gw2485tc/gw2485tc-01-500x500.jpg",
     "Specifications": {
       "Display Size": "23.8 inch",
       "Display Type": "LED",
@@ -6008,7 +6008,7 @@
     "price": "27000",
     "description": "Resolution: FHD 1920 x 1080\rDisplay: IPS, 165Hz/OC 170Hz, 1ms MPRT\rPorts: 2x HDMI, 1x DP, 1x Audio\rFeatures: HDR ready, Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigabyte/gs27f/gs27f-02-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/gigabyte/gs27f/gs27f-02-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "LED",
@@ -6057,7 +6057,7 @@
     "price": "26599",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 180Hz, 1ms (MPRT)\rPorts: 2 x  HDMI 1.4, 1 x 3.5mm Audio Out , 1 x Display Port\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/vx2479-hd/vx2479-hd-pro-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/vx2479-hd/vx2479-hd-pro-01-500x500.webp",
     "Specifications": {
       "Display Size": "24\"",
       "Display Type": "LED",
@@ -6103,7 +6103,7 @@
     "price": "27700",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 165Hz, 1ms\rPorts: HDMI, DP, Audio Out, USB\rFeatures: Free Sync, G-Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigabyte/g27fc-a/g27fc-a-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/gigabyte/g27fc-a/g27fc-a-01-500x500.webp",
     "Specifications": {
       "Display Size": "2‎7 Inch",
       "Display Type": "Curved",
@@ -6157,7 +6157,7 @@
     "price": "26500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 180Hz, 1ms (MPRT)\rPorts: 2x HDMI, 1x DP, 1x Earphone\rFeatures: 1500R Curved, HDR Ready, Flicker-free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigabyte/gs27fc/gs27fc-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/gigabyte/gs27fc/gs27fc-01-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "Curved",
@@ -6210,7 +6210,7 @@
     "price": "28999",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 60Hz, 5ms(GTG)\rPorts: USB Type-C\rFeatures: Portable USB-powered",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/zenscreen-mb166c/zenscreen-mb166c-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/zenscreen-mb166c/zenscreen-mb166c-01-500x500.webp",
     "Specifications": {
       "Display Size": "15.6 Inch",
       "Display Type": "LED",
@@ -6254,7 +6254,7 @@
     "price": "29000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: 2x HDMI, 1x VGA\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/m27fwa/m27fwa-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/m27fwa/m27fwa-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 Inch",
       "Display Type": "FHD LED",
@@ -6305,7 +6305,7 @@
     "price": "29000",
     "description": "Resolution: FHD (1920x1080)\rDisplay: IPS, 180Hz, 1 ms (GTG)\rPorts: 1x DisplayPort, 2x HDMI, Earphone Jack \rFeatures: Built-in Speakers, Adaptive-Sync, G-SYNC, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/tuf-gaming-vg249ql3a/tuf-gaming-vg249ql3a-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/tuf-gaming-vg249ql3a/tuf-gaming-vg249ql3a-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8 inch",
       "Display Type": "LED",
@@ -6365,7 +6365,7 @@
     "price": "29700",
     "description": "Resolution: QHD (2560 x 1440)\rDisplay: IPS, 165Hz, 1ms\rPorts: 1xDisplayPort 1.2, 1xHDMI 2.0\rFeatures: Headphone Output, 250nits brightness",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/thunderobot/lq25f165/lq25f165-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/thunderobot/lq25f165/lq25f165-500x500.webp",
     "Specifications": {
       "Display Size": "25 inch",
       "Display Type": "LED",
@@ -6401,7 +6401,7 @@
     "price": "29800",
     "description": "Resolution: WUXGA (1920 x 1200)\rDisplay: IPS, 60Hz, 5ms GtG\rPorts: HDMI, DP, VGA, USB\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/e24i-g4/e24i-g4-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/e24i-g4/e24i-g4-500x500.jpg",
     "Specifications": {
       "Display Size": "24-inch",
       "Display Type": "LED",
@@ -6455,7 +6455,7 @@
     "price": "28400",
     "description": "Resolution: 1920x1080\rDisplay: IPS, 1ms, 144Hz\rPorts: 1x HDMI, 1x Headphone\rFeatures: AMD FreeSync, HDR 10",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/24gn65r-b-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/24gn65r-b-500x500.webp",
     "Specifications": {
       "Display Size": "23.8\" Flat",
       "Panel Type": "IPS",
@@ -6504,7 +6504,7 @@
     "price": "28500",
     "description": "Resolution: FHD (1920x1080)\rDisplay: IPS, 60Hz, 5ms\rPorts: 1x HDMI, 1x DP, 1x D-Sub, Audio Jack, D-Sub\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/gw2780t/gw2780t-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/benq/gw2780t/gw2780t-01-500x500.jpg",
     "Specifications": {
       "Display Size": "27 Inch",
       "Display Type": "LED",
@@ -6563,7 +6563,7 @@
     "price": "29700",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 180Hz, 1ms GtG\rPorts: 2x HDMI, 1x DisplayPort\rFeatures: G-sync compatible",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/g274f/g274f-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/g274f/g274f-001-500x500.webp",
     "Specifications": {
       "Display Size": "27 Inch",
       "Display Type": "LED",
@@ -6608,7 +6608,7 @@
     "price": "30000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 60Hz, 5ms\rPorts: HDMI, DP, VGA, Audio Jack\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/p2722h/p2722h-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dell/p2722h/p2722h-01-500x500.jpg",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "LED-backlit LCD monitor",
@@ -6663,7 +6663,7 @@
     "price": "30200",
     "description": "Resolution: FHD (1920 x 1080) \rDisplay: IPS, 75Hz, 5ms\rPorts: HDMI, 3.5mm Audio Out, USB Type-C\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/modern-md271pw/modern-md271pw-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/modern-md271pw/modern-md271pw-01-500x500.jpg",
     "Specifications": {
       "Display Size": "27 Inch",
       "Panel Type": "IPS",
@@ -6714,7 +6714,7 @@
     "price": "30500",
     "description": "Resolution: 23.8\" QHD (2560 x 1440)\rDisplay: IPS, 75Hz, 5ms\rPorts: 1x HDMI, 1x DP, 4x USB-A, USB-B\rFeatures: Anti-glare, HP Eye Ease",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/e24q-g5/e24q-g5-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/e24q-g5/e24q-g5-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8\"",
       "Display Type": "IPS-Type LCD",
@@ -6763,7 +6763,7 @@
     "price": "31500",
     "description": "Resolution: UHD (3840x2160)\rDisplay: IPS, 60Hz, 5ms (OD)\rPorts: 2x HDMI, 1x DP, 1xUSB Type-C, Audio out\rFeatures: Flicker Free, Low Bluelight, HDR",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/walton/wd27ui08/wd27ui08-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/walton/wd27ui08/wd27ui08-01-500x500.webp",
     "Specifications": {
       "Display Size": "27\" (68.58 cm)",
       "Display Type": "LED Backlit Display",
@@ -6812,7 +6812,7 @@
     "price": "31800",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: HDMI, VGA, 3.5mm Audio Out\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/va329he/va329he-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/va329he/va329he-01-500x500.jpg",
     "Specifications": {
       "Display Size": "31.5 Inch",
       "Display Type": "LED",
@@ -6866,7 +6866,7 @@
     "price": "31999",
     "description": "Resolution: QHD (2560 x 1440)\rDisplay: IPS, 180Hz, 1ms\rPorts: 1xDisplayPort 1.4, 2xHDMI 2.0, 1 x Headphone Jack\rFeatures: Headphone Output, 250nits brightness",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/thunderobot/lq27f180/lq27f180-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/thunderobot/lq27f180/lq27f180-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "LED",
@@ -6908,7 +6908,7 @@
     "price": "30000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms GtG\rPorts: 1x HDMI, 1x DP, USB, Type-C\rFeatures: 5MP Webcam, Speaker, AMD FreeSync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/m24/m24-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/m24/m24-01-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "LED",
@@ -6966,7 +6966,7 @@
     "price": "31500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 165Hz, 1ms\rPorts: HDMI, DP, Audio Jack, USB\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vg27vq/vg27vq-1-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/vg27vq/vg27vq-1-500x500.jpg",
     "Specifications": {
       "Display Size": "Wide Screen 27.0\"(68.6cm)",
       "Panel Type": "VA",
@@ -7009,7 +7009,7 @@
     "price": "32000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 165Hz, 1ms\rPorts: HDMI, DP, Audio Jack\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/ex2710s/ex2710s-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/benq/ex2710s/ex2710s-01-500x500.jpg",
     "Specifications": {
       "Display Size": "27 Inch",
       "Display Type": "LED",
@@ -7067,7 +7067,7 @@
     "price": "32500",
     "description": "Resolution: FHD (1920x1080)\rDisplay: VA, 240Hz, 1ms (MPRT)\rPorts: 2x HDMI 2.0, 1x DP1.4, 1x Audio Out\rFeatures: Low Blue Light, AMD FreeSync, 1500R Curvature",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lenovo/legion-r27fc-30/legion-r27fc-30-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lenovo/legion-r27fc-30/legion-r27fc-30-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "WLED",
@@ -7126,7 +7126,7 @@
     "price": "32500",
     "description": "Resolution: WFHD (2560 x 1080)\rDisplay: IPS, 75Hz, 4ms\rPorts: HDMI, DP, 3.5mm Audio Out\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/va2932-mhd/va2932-mhd-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/va2932-mhd/va2932-mhd-01-500x500.jpg",
     "Specifications": {
       "Display Size": "29 inch",
       "Display Type": "LED",
@@ -7183,7 +7183,7 @@
     "price": "32000",
     "description": "Resolution: FHD (1920×1080)\rDisplay: VA, 240Hz, 1ms\rPorts: 2x HDMI, 2x DP, 1x USB, 1x Audio Out\rFeatures: No Image Blurring or Ghosting",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dhi-lm27-e240a-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dhi-lm27-e240a-500x500.webp",
     "Specifications": {
       "Display Size": "27 inches",
       "Display Type": "E-LED",
@@ -7233,7 +7233,7 @@
     "price": "33000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 60Hz, 4 ms GTG\rPorts: HDMI, VGA\rFeatures: Flicker Free, Eye Care",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/acer/eb321hq-abi/eb321hq-abi-02-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/acer/eb321hq-abi/eb321hq-abi-02-500x500.webp",
     "Specifications": {
       "Display Size": "31.5 Inch",
       "Display Type": "LCD",
@@ -7277,7 +7277,7 @@
     "price": "28500",
     "description": "Resolution: FHD (1920x1080) \rDisplay: IPS, 75Hz, 5ms\rPorts: 1x DP,1x HDMI, 1x VGA\rFeatures: Free Sync, Eye Care, Flicker Free, Wall Mountable",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/va27eqsb/va27eqsb-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/va27eqsb/va27eqsb-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Panel Type": "IPS",
@@ -7330,7 +7330,7 @@
     "price": "30300",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: 1x HDMI, 1x DP, 4x USB-A, USB-B\rFeatures: Anti-glare, HP Eye Ease",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/e27-g5/e27-g5-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/e27-g5/e27-g5-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "IPS",
@@ -7375,7 +7375,7 @@
     "price": "33200",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 60Hz, 5ms\rPorts: HDMI, VGA, DP, Audio Input\rFeatures: Web Camera, Microphone",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/be24eqk/asus-be24eqk-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/be24eqk/asus-be24eqk-01-500x500.jpg",
     "Specifications": {
       "Display Size": "23.8 Inch",
       "Display Type": "LED",
@@ -7434,7 +7434,7 @@
     "price": "33000",
     "description": "Resolution: 2K (2560 x 1440)\rDisplay: IPS, 165Hz, 1ms\rPorts: 1x DP 1.4, 2x HDMI 2.0, 1x Type-C\rFeatures: Adaptive-Sync, Blue Light Protection",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/xiaomi/x27gq/x27gq-011-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/xiaomi/x27gq/x27gq-011-500x500.webp",
     "Specifications": {
       "Display Size": "27 Inch",
       "Display Type": "LED",
@@ -7477,7 +7477,7 @@
     "price": "33500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 60Hz, 14 ms (GtG)\rPorts: HDMI, USB Type-C\rFeatures: Blue Light Filter, Anti-scratch Touch Screen, Pivot-able Display",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/td1655/td1655-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/td1655/td1655-01-500x500.jpg",
     "Specifications": {
       "Display Size": "16 Inch",
       "Display Type": "LCD",
@@ -7530,7 +7530,7 @@
     "price": "33000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 180Hz, 1 ms (GTG)\rPorts: 1x DisplayPort 1.2, 2x HDMI, Earphone Jack \rFeatures: Built-in Speakers, Adaptive-Sync, G-SYNC",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/tuf-gaming-vg279q3a/tuf-gaming-vg279q3a-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/tuf-gaming-vg279q3a/tuf-gaming-vg279q3a-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "LED",
@@ -7583,7 +7583,7 @@
     "price": "34200",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 250Hz, 1ms MPRT\rPorts: 2x HDMI, 1x DisplayPort, 1x Headphone out\rFeatures: Adaptive-Sync Compatible, Anti-glare, 1500R curvature",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/mag-27c6x/mag-27c6x-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/mag-27c6x/mag-27c6x-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "LED",
@@ -7633,7 +7633,7 @@
     "price": "31200",
     "description": "Resolution: QHD (2560x1440)\rDisplay: IPS, 165Hz, 1 ms (OD)\rPorts: 2x HDMI, 2x DP, Audio out\rFeatures: Built-in 2x 2W Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/walton/wd27gi06/cined-wd27gi06-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/walton/wd27gi06/cined-wd27gi06-001-500x500.webp",
     "Specifications": {
       "Display Size": "27\" (68.58 cm)",
       "Display Type": "LED Backlit Display",
@@ -7689,7 +7689,7 @@
     "price": "33300",
     "description": "Resolution: FHD (1920×1080)\rDisplay: VA, 200Hz, 1ms (with OD)\rPorts: USB, HDMI, DP, SPK, PHONE, DC\rFeatures: VESA Wall Mount, Built-in Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/value-top/z32vfr200/z32vfr200-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/value-top/z32vfr200/z32vfr200-01-500x500.webp",
     "Specifications": {
       "Display Size": "31.5\"",
       "Display Type": "LED",
@@ -7740,7 +7740,7 @@
     "price": "35700",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 180Hz, 1ms (MPRT)\rPorts: 2 x HDMI 1.4, 1 x 3.5mm Audio Out\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/vx2779-hd-pro/vx2779-hd-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/vx2779-hd-pro/vx2779-hd-001-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "LED",
@@ -7788,7 +7788,7 @@
     "price": "32100",
     "description": "Resolution: QHD (2560x1440)\rDisplay: IPS, 165Hz, 1 ms (OD)\rPorts: 2x HDMI, 2x DP, Audio out\rFeatures: Built-in 2x 2W Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/walton/wd27gi07/wd27gi07-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/walton/wd27gi07/wd27gi07-01-500x500.webp",
     "Specifications": {
       "Display Size": "27\" (68.58 cm)",
       "Display Type": "LED Backlit Display",
@@ -7843,7 +7843,7 @@
     "price": "36000",
     "description": "Resolution: QHD (2560x1440)\rDisplay: IPS, 180Hz, 1ms\rPorts: DP1.4×2，HDMI 2.1×2，USB×1(only upgrade), Audio out×1 \rFeatures: Low Blue Light, VESA wall mount",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm27-e331a/dhi-lm27-e331a-02-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/dhi-lm27-e331a/dhi-lm27-e331a-02-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "E-LED Backlit Display",
@@ -7893,7 +7893,7 @@
     "price": "37000",
     "description": "Resolution: QHD (2560 x 1440)\rDisplay: VA, 165Hz, 1ms (MPRT)\rPorts: 2x HDMI 2.0, 1x DP1.4, 1x Audio Out\rFeatures: Low Blue Light, AMD FreeSync, Built-in Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lenovo/g27-30/g27-30-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lenovo/g27-30/g27-30-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "WLED",
@@ -7948,7 +7948,7 @@
     "price": "37500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 180Hz, 0.5ms MPRT\rPorts: 2 x HDMI, 1 x DisplayPort, 1 x Audio Out\rFeatures: Flicker Free, Low Blue Light, FreeSync, AdaptiveSync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/vx2728j/vx2728j-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/vx2728j/vx2728j-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "LED",
@@ -8002,7 +8002,7 @@
     "price": "38000",
     "description": "Resolution: Full HD (1920x1080)\rDisplay: VA, 170Hz, 1ms MPRT\rPorts: 2x HDMI, 1x DisplayPort, Earphone Jack\rFeatures: FreeSync, Shadow Boost, Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/tuf-gaming-vg328qa1a/tuf-gaming-vg328qa1a-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/tuf-gaming-vg328qa1a/tuf-gaming-vg328qa1a-01-500x500.webp",
     "Specifications": {
       "Display Size": "31.5 inch",
       "Display Type": "LED",
@@ -8056,7 +8056,7 @@
     "price": "37900",
     "description": "Resolution: QHD (2560 X 1440)\rDisplay: IPS, 75Hz, 5ms\rPorts: 2x DP, 1x HDMI, 1x Type-C, 2x USB 3.0, 1x 3.5mm\rFeatures: Free Sync, HDR10, Daisy Chain",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/24qp750-b/24qp750-b-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/24qp750-b/24qp750-b-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8 inch",
       "Panel Type": "IPS",
@@ -8116,7 +8116,7 @@
     "price": "38500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 60Hz, 5ms(GTG)\rPorts: HDMI, VGA, Earphone Jack\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vt229h/vt229h-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/vt229h/vt229h-500x500.webp",
     "Specifications": {
       "Display Size": "21.5 Inch",
       "Display Type": "Touch",
@@ -8171,7 +8171,7 @@
     "price": "37800",
     "description": "Resolution: QHD (2560 x 1440)\rDisplay: IPS, 75Hz, 4ms\rPorts: HDMI, DP, 3.5mm Audio Out\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/vx3276-2k-mhd-2/vx3276-2k-mhd-2-1-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/vx3276-2k-mhd-2/vx3276-2k-mhd-2-1-500x500.jpg",
     "Specifications": {
       "Display Size": "32 inch",
       "Display Type": "LED",
@@ -8227,7 +8227,7 @@
     "price": "38000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms GtG\rPorts: HDMI, DP, VGA, USB\rFeatures: Low Blue Light, Flicker-free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/e24t-g5/e24t-g5-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/e24t-g5/e24t-g5-01-500x500.webp",
     "Specifications": {
       "Display Size": "23.8 Inch",
       "Display Type": "LED",
@@ -8280,7 +8280,7 @@
     "price": "38700",
     "description": "Resolution: WFHD(2560x1080)\rDisplay: VA, 200Hz, 1ms MPRT\rPorts: 2*HDMI 2.0(180HZ),2*DP1.2(200HZ), 1*Audio Out\rFeatures: VESA wall mount, Adaptive Sync, 1500R Curvature",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm30-e330ca/dhi-lm30-e330ca-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/dhi-lm30-e330ca/dhi-lm30-e330ca-01-500x500.webp",
     "Specifications": {
       "Display Size": "30\"",
       "Display Type": "LED",
@@ -8330,7 +8330,7 @@
     "price": "39000",
     "description": "Resolution: UHD (3840×2160)\rDisplay: IPS, 60Hz, 5ms\rPorts: DP1.2×1, HDMI 2.0×2, USB x1 (for charging)\rFeatures: 2 built-in speakers, Free sync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/lm28-f400/lm28-f400-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/lm28-f400/lm28-f400-500x500.webp",
     "Specifications": {
       "Display Size": "28\"",
       "Display Type": "LED",
@@ -8378,7 +8378,7 @@
     "price": "39600",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 60Hz, 5ms, 100% sRGB\rPorts: 1x HDMI, 1 x DP, 3x USB, 1x Type-C\rFeatures: Built-in Speaker, Flicker-Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/vp2456/vp2456-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/vp2456/vp2456-01-500x500.webp",
     "Specifications": {
       "Display Size": "24 inch",
       "Display Type": "LED",
@@ -8439,7 +8439,7 @@
     "price": "39400",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 75Hz, 7ms GtG\rPorts: HDMI, VGA\rFeatures: Free Sync, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/m32f/m32f-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/m32f/m32f-01-500x500.jpg",
     "Specifications": {
       "Display Size": "31.5 Inch",
       "Display Type": "FHD LED",
@@ -8487,7 +8487,7 @@
     "price": "39999",
     "description": "Resolution: 4K (3840 × 2160)\rDisplay: IPS, 60Hz, 6ms (GTG)\rPorts: HDMI, DP, Audio Port, USB, Type-C\rFeatures: Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/xiaomi/rmmnt27nu/rmmnt27nu-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/xiaomi/rmmnt27nu/rmmnt27nu-01-500x500.webp",
     "Specifications": {
       "Display Size": "27-Inch",
       "Panel Type": "IPS",
@@ -8536,7 +8536,7 @@
     "price": "39700",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 144Hz, 1ms (GtG)\rPorts: 1 x HDMI, 1 x DP, 1 x 3.5mm jack\rFeatures: NVIDIA G-SYNC, AMD FreeSync, HDR10",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/27gn60r/27gn60r-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/27gn60r/27gn60r-01-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "LCD",
@@ -8588,7 +8588,7 @@
     "price": "39500",
     "description": "Resolution: QHD (2560 x 1440)\rDisplay: IPS, 75Hz, 5ms (GtG)\rPorts: 2 x HDMI2, 1 x DP, 1 x 3.5mm jack\rFeatures: Free Sync, Low Blue Light, HDR10",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/27qn600-b/27qn600-b-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/27qn600-b/27qn600-b-001-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "LCD",
@@ -8642,7 +8642,7 @@
     "price": "39000",
     "description": "Resolution: QHD (2560 x 1440)\rDisplay: IPS, 75Hz, 5ms GtG\rPorts: 1x HDMI, 1x DP, 4x USB-A, USB-B\rFeatures: On-screen controls; Anti-glare",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/e27q-g5/e27q-g5-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/e27q-g5/e27q-g5-01-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "IPS",
@@ -8689,7 +8689,7 @@
     "price": "40500",
     "description": "Resolution: Full HD (1920 x 1080)\rDisplay: IPS, 165Hz, 1ms MPRT\rPorts: 2x HDMI, 1x DP, Earphone jack\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/tuf-vg279ql1a/tuf-vg279ql1a-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/tuf-vg279ql1a/tuf-vg279ql1a-01-500x500.jpg",
     "Specifications": {
       "Display Size": "Wide Screen 27.0\"(68.47cm) 16:9",
       "Panel Type": "IPS",
@@ -8729,7 +8729,7 @@
     "price": "41500",
     "description": "Resolution: FHD 1,920 x 1,080\rDisplay: VA, 165Hz, 1ms(MPRT)\rPorts: 1.4x HDMI, 1.2x DP\rFeatures: AMD FreeSync, Flicker Free, Low blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/samsung/odyssey-g3-ls27ag320nwx/odyssey-g3-ls27ag320nwx-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/samsung/odyssey-g3-ls27ag320nwx/odyssey-g3-ls27ag320nwx-01-500x500.webp",
     "Specifications": {
       "Display Size": "32 Inch",
       "Display Type": "LED",
@@ -8782,7 +8782,7 @@
     "price": "42200",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 75Hz, 5ms\rPorts: HDMI, DP, Audio, USB Type-C\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/proart-pa247cv/proart-pa247cv-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/proart-pa247cv/proart-pa247cv-01-500x500.jpg",
     "Specifications": {
       "Display Size": "23.8\"",
       "Panel Type": "IPS",
@@ -8824,7 +8824,7 @@
     "price": "41000",
     "description": "Resolution: FHD (1920x1080)\rDisplay: IPS, 144Hz, 1ms\rPorts: 1x HDMI, 1x DP, 1 x Audio port\rFeatures: ComfortView Plus, Height Adjustment",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/27gn65r-b/27gn65r-b-05-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/27gn65r-b/27gn65r-b-05-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "LED",
@@ -8871,7 +8871,7 @@
     "price": "40000",
     "description": "Resolution: WQHD (2560 x 1440)\rDisplay: VA, 180Hz, 1ms MPRT\rPorts: 2x HDMI2.0, 2x DP1.4\rFeatures: AMD FreeSync, Low Blue Light, 1500R Curvature",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/xiaomi/redmi-g34wq/-redmi-g34wq-03-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/xiaomi/redmi-g34wq/-redmi-g34wq-03-500x500.webp",
     "Specifications": {
       "Display Size": "34 Inch",
       "Display Type": "Ultra-wide QHD display",
@@ -8916,7 +8916,7 @@
     "price": "42200",
     "description": "Resolution: WQHD(2560 x 1440)\rDisplay: VA, 170Hz, 1ms MPRT\rPorts: 2x HDMI, 1x DisplayPort, 1x Earphone out\rFeatures: Low Blue Light, Flicker-Free, Adaptive-Sync, 1500R Curvature",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/g32cq5p/g32cq5p-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/g32cq5p/g32cq5p-001-500x500.webp",
     "Specifications": {
       "Display Size": "31.5 inch",
       "Display Type": "LED",
@@ -8968,7 +8968,7 @@
     "price": "43999",
     "description": "Resolution: 4K (3840 x 2160) pixel\rDisplay: IPS, 60Hz, 6ms\rPorts: HDMI, Display Port, USB-C, Audio Output\rFeatures: Anti-blue light design, VESA wall mounting",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm27-u401a/dhi-lm27-u401a-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/dhi-lm27-u401a/dhi-lm27-u401a-01-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "LED",
@@ -9011,7 +9011,7 @@
     "price": "44500",
     "description": "Resolution: QHD (2560 x 1440)\rDisplay: VA, 165Hz, 0.5ms (MPRT)\rPorts: 2x HDMI 2.0, 1x DP1.4, 1x Audio Out\rFeatures: Low Blue Light, AMD FreeSync, 1500R Curvature",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lenovo/g32qc-30/g32qc-30-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lenovo/g32qc-30/g32qc-30-01-500x500.webp",
     "Specifications": {
       "Display Size": "32 inch",
       "Display Type": "WLED",
@@ -9068,7 +9068,7 @@
     "price": "44700",
     "description": "Resolution: WUXGA (1920 x 1200)\rDisplay: IPS, 75Hz, 5ms\rPorts: HDMI, DP, VGA, Audio Jack, USB\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/pa248qv/pa248qv-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/pa248qv/pa248qv-01-500x500.jpg",
     "Specifications": {
       "Display Size": "24.1",
       "Display Type": "LED",
@@ -9127,7 +9127,7 @@
     "price": "45500",
     "description": "Resolution: QHD (2560 x 1440)\rDisplay: VA, 165Hz, 1ms GTG\rPorts: 1 x DisplayPort, 2 x HDMI, 1 x 3.5 mm Audio Jack\rFeatures: AMD FreeSync, Low Blue Light, 1500R Curvature",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/hp-monitor/32c/32c-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/hp-monitor/32c/32c-01-500x500.webp",
     "Specifications": {
       "Display Size": "31.5 Inch",
       "Panel Type": "VA",
@@ -9177,7 +9177,7 @@
     "price": "44500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 180Hz, 1ms GtG\rPorts: 1x DisplayPort, 1x HDMI, 1 x Audio Jack\rFeatures: Low Blue Light, Flicker-free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/rog-strix-xg256q/rog-strix-xg256q-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/rog-strix-xg256q/rog-strix-xg256q-01-500x500.webp",
     "Specifications": {
       "Display Size": "24.5-inch",
       "Display Type": "LED",
@@ -9231,7 +9231,7 @@
     "price": "46000",
     "description": "Resolution: WQHD (2560 x 1440)\rDisplay: IPS, 75Hz, 1ms\rPorts: HDMI, DP, Audio Out, USB Hub\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/va27aqsb/va27aqsb-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/va27aqsb/va27aqsb-01-500x500.jpg",
     "Specifications": {
       "Display Size": "27 Inch",
       "Display Type": "LED",
@@ -9289,7 +9289,7 @@
     "price": "46000",
     "description": "Resolution: QHD (2560 x 1440)\rDisplay: IPS, 165Hz/OC 170Hz, 1ms (MPRT)\rPorts: 2x HDMI, 1x Displayport, 1x Earphone Jack\rFeatures: Flicker-Free, Low Blue Light, Black Equalizer, Crosshair",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigabyte/gs32q/gs32q-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/gigabyte/gs32q/gs32q-01-500x500.webp",
     "Specifications": {
       "Display Size": "31.5 inch",
       "Display Type": "LED",
@@ -9339,7 +9339,7 @@
     "price": "46500",
     "description": "Resolution: 2K QHD (2560 x 1440)\rDisplay: IPS LCD, 180Hz, 1ms (Typ)\rPorts: 2x DP , 2x HDMI, 1x Audio Port\rFeatures: Free-Sync, Low Blue Light, HDR1000",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/xiaomi/g-pro-27i/g-pro-27i-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/xiaomi/g-pro-27i/g-pro-27i-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "IPS",
@@ -9387,7 +9387,7 @@
     "price": "45800",
     "description": "Resolution: 4K UHD (3840 x 2160)\rDisplay: IPS, 60Hz, 4ms\rPorts: 2x HDMI, 1x DisplayPort, 1x Type C\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/modern-md271ul/modern-md271ul-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/modern-md271ul/modern-md271ul-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 Inch",
       "Display Type": "LED",
@@ -9430,7 +9430,7 @@
     "price": "47000",
     "description": "Resolution: QHD (2560 x 1440)\rDisplay: IPS, 165Hz, 1ms MPRT, <8ms GTG\rPorts: 2x HDMI, 1x DisplayPort \rFeatures: HDR10, AMD FreeSync Premium, NVIDIA G-Sync Compatible",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/Corsair/315qhd165/315qhd165-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/Corsair/315qhd165/315qhd165-01-500x500.webp",
     "Specifications": {
       "Display Size": "32 inch",
       "Display Type": "LED",
@@ -9479,7 +9479,7 @@
     "price": "47000",
     "description": "Resolution: FullHD (1920 x 1080)\rDisplay: IPS, 280Hz, 1ms\rPorts: 2x HDMI 1x DP\rFeatures: G-Synce, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vg279qm/vg279qm-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/vg279qm/vg279qm-500x500.jpg",
     "Specifications": {
       "Display Size": "27 Inch",
       "Display Type": "LED",
@@ -9540,7 +9540,7 @@
     "price": "46500",
     "description": "Resolution: WFHD (2560 x 1080)\rDisplay: VA, 200Hz, 1ms (MPRT)\rPorts: HDMI, DP, USB, Earphone Jack\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vg30vql1a/vg30vql1a-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/vg30vql1a/vg30vql1a-01-500x500.jpg",
     "Specifications": {
       "Display Size": "29.5 Inch",
       "Display Type": "LED",
@@ -9600,7 +9600,7 @@
     "price": "46999",
     "description": "Resolution: QHD (2,560 x 1,440)\rDisplay: VA, 165Hz, 1ms(MPRT)\rPorts: 1x HDMI2.0, 1x DP1.4\rFeatures: AMD FreeSync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/samsung/odyssey-g5/odyssey-g5-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/samsung/odyssey-g5/odyssey-g5-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 Inch",
       "Display Type": "LED",
@@ -9651,7 +9651,7 @@
     "price": "46500",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 60Hz, 14ms (Typ)\rPorts: 1 x HDMI1.4, 1 xUSB-A,\rFeatures: Anti-Glare, Flicker Free, HDR10",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/27sr50f-w/27sr50f-w-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/27sr50f-w/27sr50f-w-01-500x500.webp",
     "Specifications": {
       "Display Size": "27\"",
       "Display Type": "LCD",
@@ -9698,7 +9698,7 @@
     "price": "49500",
     "description": "Resolution: WQHD (2560x1440)\rDisplay: VA, 180Hz, 1ms GtG\rPorts: 1x DisplayPort, 1x HDMI, 1 x Audio Jack\rFeatures: Low Blue Light, Flicker-free, 1500R Curvature",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/rog-strix-xg27wcs/rog-strix-xg27wcs-03-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/rog-strix-xg27wcs/rog-strix-xg27wcs-03-500x500.webp",
     "Specifications": {
       "Display Size": "27-inch",
       "Display Type": "LED",
@@ -9756,7 +9756,7 @@
     "price": "49800",
     "description": "Resolution: UHD (3840 x 2160) 4K\rDisplay: VA, 60Hz, 3ms GTG\rPorts: HDMI, DP, 3.5mm audio plug\rFeatures: Free Sync, G-Sync Support, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/vx3211-4k-mhd/vx3211-4k-mhd-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/vx3211-4k-mhd/vx3211-4k-mhd-01-500x500.jpg",
     "Specifications": {
       "Display Size": "32 Inch",
       "Display Type": "LED",
@@ -9813,7 +9813,7 @@
     "price": "49900",
     "description": "Resolution: QHD (2560x1440) \rDisplay: IPS, 60Hz, 5ms\rPorts: 2xHDMI, 1xUSB Type-C, 4xUSB 3.1\rFeatures: HDR10, In-built Speaker, Pantone Connect",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/pd2700q/1-pd2705q-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/benq/pd2700q/1-pd2705q-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Panel Type": "IPS",
@@ -9871,7 +9871,7 @@
     "price": "50000",
     "description": "Resolution: WQHD (2560 x 1440) 2K \rDisplay: IPS, 75Hz, 5ms(GTG)\rPorts: HDMI, DP, VGA, Earphone Jack\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vp32aq/vp32aq-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/vp32aq/vp32aq-01-500x500.jpg",
     "Specifications": {
       "Display Size": "32 Inch",
       "Display Type": "LED",
@@ -9927,7 +9927,7 @@
     "price": "49800",
     "description": "Resolution: WQHD (3440x1440)\rDisplay: VA, 165Hz, 1ms MPRT\rPorts: DP1.4×2，HDMI 2.0×2，Audio out×1\rFeatures: Adaptive-Sync Technology, 1500R exquisite curvature",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/lm34-e330c/lm34-e330c-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/lm34-e330c/lm34-e330c-01-500x500.webp",
     "Specifications": {
       "Display Size": "34\"",
       "Display Type": "E-LED",
@@ -9977,7 +9977,7 @@
     "price": "50500",
     "description": "Resolution: WQHD (2560x1440)\rDisplay: IPS, 180Hz, 1ms GtG\rPorts: 1x DisplayPort, 1x HDMI, 1 x Audio Jack\rFeatures: Low Blue Light, Flicker-free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/rog-strix-xg27acs/rog-strix-xg27acs-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/rog-strix-xg27acs/rog-strix-xg27acs-01-500x500.webp",
     "Specifications": {
       "Display Size": "27-inch",
       "Display Type": "LED",
@@ -10035,7 +10035,7 @@
     "price": "52000",
     "description": "Resolution: WQHD (3440 x 1440)\rDisplay: IPS, 60Hz, 1ms (with OD)\rPorts: HDMI, DP, SPK, DC\rFeatures: VESA Wall Mount, Built-in Speaker",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/value-top/w34iruq/w34iruq-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/value-top/w34iruq/w34iruq-01-500x500.webp",
     "Specifications": {
       "Display Size": "34\"",
       "Display Type": "LED",
@@ -10088,7 +10088,7 @@
     "price": "52500",
     "description": "Resolution: QHD 2560 x 1440 \rDisplay: VA, 165Hz/OC 170Hz, 1ms MPRT\rPorts: 2x HDMI, 1x DP, 1x Audio\rFeatures: HDR ready, Free Sync, Flicker Free, 1500R Curved",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigabyte/gs34wqc/gs34wqc-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/gigabyte/gs34wqc/gs34wqc-01-500x500.webp",
     "Specifications": {
       "Display Size": "34 inch",
       "Display Type": "Curved",
@@ -10140,7 +10140,7 @@
     "price": "54000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: VA, 165Hz, 1ms MPRT\rPorts: HDMI, D-Sub, VGA, Earphone jack\rFeatures: Free Sync, Trace Free Technology, Shadow Boost",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vg328h1b/vg328h1b-1-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/vg328h1b/vg328h1b-1-500x500.jpg",
     "Specifications": {
       "Display Size": "31.5 Inch",
       "Display Type": "LED (Curvature)\r\nPanel Backlight: LED",
@@ -10198,7 +10198,7 @@
     "price": "53000",
     "description": "Resolution: UHD (3840 x 2160)\rDisplay: IPS, 60Hz, 5ms GtG\rPorts: HDMI, DP, Headphone Out\rFeatures: Free Sync, Flicker Free, Smart Energy Saving",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/27up600-w/27up600-w-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/27up600-w/27up600-w-01-500x500.jpg",
     "Specifications": {
       "Display Size": "27 Inch",
       "Panel Type": "IPS",
@@ -10248,7 +10248,7 @@
     "price": "55000",
     "description": "Resolution: 4K UHD (3840x2160)\rDisplay: IPS, 60Hz, 5ms\rPorts: 2x HDMI, 1x DP, 1x Type-C\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/ew2880u/ew2880u-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/benq/ew2880u/ew2880u-01-500x500.webp",
     "Specifications": {
       "Display Size": "28 inch",
       "Display Type": "LED",
@@ -10308,7 +10308,7 @@
     "price": "51000",
     "description": "Resolution: QHD (2,560 x 1,440)\rDisplay: VA, 165Hz, 1ms(MPRT)\rPorts: 1x HDMI2.0, 1x DP1.4\rFeatures: AMD FreeSync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/samsung/odyssey-g5/odyssey-g5-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/samsung/odyssey-g5/odyssey-g5-01-500x500.webp",
     "Specifications": {
       "Display Size": "32 Inch",
       "Display Type": "LED",
@@ -10359,7 +10359,7 @@
     "price": "55000",
     "description": "Resolution: 2K QHD (2560 x 1440)\rDisplay: IPS, 60Hz, 5ms, 100% sRGB\rPorts: 1x HDMI, 1 x DP, 2x USB, 1x Type-C\rFeatures: Built-in Speaker, Flicker-Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/vp2756-2k/vp2756-2k-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/vp2756-2k/vp2756-2k-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "LED",
@@ -10420,7 +10420,7 @@
     "price": "53500",
     "description": "Resolution: WQHD (3440 x 1440) \rDisplay: VA, 144Hz, 1ms MPRT\rPorts: HDMI, DP, Audio Jack\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigabyte/g34wqc/g34wqc-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/gigabyte/g34wqc/g34wqc-500x500.webp",
     "Specifications": {
       "Display Size": "34 Inch",
       "Display Type": "Curved",
@@ -10472,7 +10472,7 @@
     "price": "54500",
     "description": "Resolution: WQHD (2560 x 1440)\rDisplay: IPS, 75Hz, 5ms\rPorts: HDMI, Mini DP, DP, USB, Audio Jack\rFeatures: Adaptive-Sync, Motion Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/proart-pa278qv/proart-pa278qv-1-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/proart-pa278qv/proart-pa278qv-1-500x500.jpg",
     "Specifications": {
       "Display Size": "27 Inch",
       "Display Type": "LED",
@@ -10533,7 +10533,7 @@
     "price": "56000",
     "description": "Resolution: UHD (3840x2160) 4K\rDisplay: IPS, 60Hz, 5ms(GTG)\rPorts: HDMI, DP, Earphone Jack\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/tuf-vg289q/tuf-vg289q-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/tuf-vg289q/tuf-vg289q-01-500x500.jpg",
     "Specifications": {
       "Display Size": "28\"",
       "Display Type": "LED",
@@ -10575,7 +10575,7 @@
     "price": "55800",
     "description": "Resolution: QHD (2560x1440)\rDisplay: IPS, 165Hz, 1ms\rPorts: 1x Audio, 1x DP, 2x HDMI, 2x Thunderbolt port, 2x USB 3.0\rFeatures: G-Sync, Free Sync, HDR10",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/27gr75q-b/27gr75q-b-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/27gr75q-b/27gr75q-b-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "IPS",
@@ -10627,7 +10627,7 @@
     "price": "54200",
     "description": "Resolution: UWQHD (3440 x 1440)\rDisplay: VA, 144Hz, 1ms(MPRT)\rPorts: 1 x DisplayPort, 2 x HDMI, 1x Earphone out\rFeatures: Adaptive-Sync, Anti-Flicker, RGB effect",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/optix-mag342cqr/optix-mag342cqr-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/optix-mag342cqr/optix-mag342cqr-01-500x500.webp",
     "Specifications": {
       "Display Size": "34\" (86.36 cm)",
       "Panel Type": "VA",
@@ -10682,7 +10682,7 @@
     "price": "57000",
     "description": "Resolution: QHD (2,560 x 1,440)\rDisplay: IPS, 165Hz, 1ms(GTG)\rPorts: 1x HDMI2.0, 1x DP1.2, 1 x Headphone  \rFeatures: Eye Saver Mode, Flicker Free, FreeSync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/samsung/odyssey-g5-32-inch/odyssey-g5-011-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/samsung/odyssey-g5-32-inch/odyssey-g5-011-500x500.webp",
     "Specifications": {
       "Display Size": "32 Inch",
       "Display Type": "LED",
@@ -10738,7 +10738,7 @@
     "price": "60000",
     "description": "Resolution: QHD (2560x1440) 2k \rDisplay: IPS, 75Hz, 5ms GtG\rPorts: HDMI, DP, Audio Jack, USB Type-C\rFeatures: Free Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/27qn880-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/27qn880-500x500.webp",
     "Specifications": {
       "Display Size": "27 Inch",
       "Panel Type": "IPS",
@@ -10791,7 +10791,7 @@
     "price": "61500",
     "description": "Resolution: UWQHD (3440 x 1440)\rDisplay: VA, 180Hz, 1ms (MPRT)\rPorts: 1 x DisplayPort, 2 x HDMI, 1x Earphone out\rFeatures: Adaptive-Sync, Anti-Flicker, HDR, RGB Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/mag-345cqr/mag-345cqr-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/mag-345cqr/mag-345cqr-01-500x500.webp",
     "Specifications": {
       "Display Size": "34\"",
       "Panel Type": "VA",
@@ -10845,7 +10845,7 @@
     "price": "61000",
     "description": "Resolution: UHD (3840 x 2160)\rDisplay: IPS, 144Hz, 1ms MPRT\rPorts: HDMI, DP, Earphone Jack, USB Type-C\rFeatures: Free Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigabyte/m28u/m28u-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/gigabyte/m28u/m28u-500x500.webp",
     "Specifications": {
       "Display Size": "28\" SS IPS",
       "Panel Type": "SS IPS",
@@ -10900,7 +10900,7 @@
     "price": "66800",
     "description": "Resolution: UHD (3840 x 2160) 4K\rDisplay: IPS, 60Hz, 5ms GtG\rPorts: 2x HDMI, 1x DP, Audio Jack\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/32un650-w/32un650-w-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/32un650-w/32un650-w-500x500.jpg",
     "Specifications": {
       "Display Size": "31.5 Inch",
       "Display Type": "LED",
@@ -10954,7 +10954,7 @@
     "price": "66500",
     "description": "Resolution:  4K UHD (3840 X 2160)\rDisplay: IPS, 60Hz, 5ms GTG\rPorts: HDMI, DP, USB Type-C, Headphone Out\rFeatures: Free Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/27up850-w/27up850-w-1-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/27up850-w/27up850-w-1-500x500.jpg",
     "Specifications": {
       "Display Size": "27 Inch",
       "Display Type": "4K",
@@ -11012,7 +11012,7 @@
     "price": "68000",
     "description": "Resolution: WQHD (3440 x 1440) \rDisplay: IPS, 75Hz, 4ms\rPorts: HDMI, DP, 3.5mm Audio Out\rFeatures: AMD FreeSync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/va3456-mhdj/va3456-mhdj-front-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/va3456-mhdj/va3456-mhdj-front-500x500.jpg",
     "Specifications": {
       "Display Size": "34 inch",
       "Display Type": "LED",
@@ -11070,7 +11070,7 @@
     "price": "69000",
     "description": "Resolution:  QHD (2560 x 1440) \rDisplay: IPS, 165Hz, 1ms GtG\rPorts: 2x HDMI, 1x DP, 3x USB, Headphone Out\rFeatures: Free Sync, G-Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/32gp850-b/32gp850-b-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/32gp850-b/32gp850-b-500x500.jpg",
     "Specifications": {
       "Display Size": "32 Inch",
       "Panel Type": "Nano IPS",
@@ -11126,7 +11126,7 @@
     "price": "66000",
     "description": "Resolution: QHD (2560x1440)\rDisplay: IPS, 165Hz (O/C 180Hz), 1ms GTG\rPorts: 2x HDMI, 1x DP, 3x USB, Headphone Out\rFeatures: Free Sync, G-Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/27gp850-b/27gp850-b-1-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/27gp850-b/27gp850-b-1-500x500.jpg",
     "Specifications": {
       "Display Size": "27 Inch",
       "Panel Type": "IPS",
@@ -11182,7 +11182,7 @@
     "price": "73000",
     "description": "Resolution: UHD (3840 x 2160) 4K \rDisplay: IPS, 60Hz, 5ms GtG \rPorts: HDMI, DP, Audio Jack, USB Type-C\rFeatures: Free Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/27UN880/27UN880 (2)-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/27UN880/27UN880 (2)-500x500.jpg",
     "Specifications": {
       "Display Size": "27 Inch",
       "Panel Type": "IPS",
@@ -11240,7 +11240,7 @@
     "price": "72000",
     "description": "Resolution:  UHD (3840 x 2160) 4K \rDisplay: IPS, 75Hz, 5ms (GTG)\rPorts: HDMI, DP, VGA, 3.5mm Audio Out, USB Type-C\rFeatures: Free Sync, G-Sync, Flicker Free, ASUS Ultra-Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/pa279CV/asus-proart-display-pa279cv-4k-monitor-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/pa279CV/asus-proart-display-pa279cv-4k-monitor-01-500x500.jpg",
     "Specifications": {
       "Display Size": "27 inches",
       "Display Type": "LED",
@@ -11304,7 +11304,7 @@
     "price": "70200",
     "description": "Resolution: WQHD (2560 x 1440) \rDisplay: IPS, 75Hz, 5ms GtG\rPorts: 2x HDMI, 1x DP, 4x USB, DVI\rFeatures: Adaptive-Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/pa328qv/asus-proart-pa328qv-wqhd-monitor-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/pa328qv/asus-proart-pa328qv-wqhd-monitor-01-500x500.jpg",
     "Specifications": {
       "Display Size": "31.5 Inch",
       "Display Type": "LED",
@@ -11365,7 +11365,7 @@
     "price": "73000",
     "description": "Resolution: UHD (3840 x 2160)\rDisplay: SS VA, 144Hz, 1ms MPRT\rPorts: HDMI, DP, USB Type-C\rFeatures: Free Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigabyte/m32uc/m32uc-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/gigabyte/m32uc/m32uc-01-500x500.webp",
     "Specifications": {
       "Display Size": "31.5 Inch",
       "Display Type": "Curved",
@@ -11424,7 +11424,7 @@
     "price": "76000",
     "description": "Resolution: 4K UHD (3840 x 2160)\rDisplay: IPS, 60Hz, 5ms, 100% sRGB\rPorts: 1x HDMI, 1 x DP, 2x USB, 1x Type-C\rFeatures: Built-in Speaker, Flicker-Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/vp2756-4k-/vp2756-4k-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/vp2756-4k-/vp2756-4k-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "LED",
@@ -11485,7 +11485,7 @@
     "price": "78500",
     "description": "Resolution: 5K (5120 x 2160) pixel\rDisplay: IPS, 60Hz, 1ms (with OD)\rPorts: HDMI+DP+AUDIO OUT+USBB*1+USBA*2+TYPE-C PD 65W\rFeatures: Flicker Free, G-Sync, Freesync",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/value-top/w40iru5/w40iru5-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/value-top/w40iru5/w40iru5-001-500x500.webp",
     "Specifications": {
       "Display Size": "40\"",
       "Panel Type": "IPS",
@@ -11530,7 +11530,7 @@
     "price": "80000",
     "description": "Resolution:  UHD (3840 x 2160) 4K \rDisplay: IPS, 60Hz, 5ms (GTG)\rPorts: HDMI, DP, USB, USB Type-C\rFeatures: Adaptive Sync, Flicker Free, TÜV Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/proart-display-pa279crv/proart-display-pa279crv-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/proart-display-pa279crv/proart-display-pa279crv-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inches",
       "Display Type": "LED",
@@ -11593,7 +11593,7 @@
     "price": "76000",
     "description": "Resolution: UHD (3840 x 2160)\rDisplay: IPS, 144Hz, 1ms MPRT\rPorts: HDMI, DP, Earphone Jack, USB Type-C\rFeatures: Free Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/gigabyte/m32u/m32u-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/gigabyte/m32u/m32u-001-500x500.webp",
     "Specifications": {
       "Display Size": "31.5 Inch",
       "Panel Type": "SS IPS",
@@ -11649,7 +11649,7 @@
     "price": "95200",
     "description": "Resolution: UHD (3840 x 2160) 4K \rDisplay: IPS, 60Hz, 5ms GtG\rPorts: 2x HDMI, 1x DP, 2x USB, Type-C, Audio Jack\rFeatures: Free Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/32un880-b/32un880-b-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/32un880-b/32un880-b-500x500.webp",
     "Specifications": {
       "Display Size": "32 Inch",
       "Panel Type": "IPS",
@@ -11707,7 +11707,7 @@
     "price": "98000",
     "description": "Resolution: QHD (3440x1440) \rDisplay: IPS, 60Hz, 5ms (GtG at Faster)\rPorts: HDMI, DP, LAN Port, USB, USB Type-C\rFeatures: HDR10, One Click Stand, OnScreen Control",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/34wq75c-b/34wq75c-b-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/34wq75c-b/34wq75c-b-01-500x500.webp",
     "Specifications": {
       "Display Size": "34 Inch",
       "Display Type": "Curved",
@@ -11763,7 +11763,7 @@
     "price": "98000",
     "description": "Resolution: 4K UHD (3840 x2160)\rDisplay: IPS, 144Hz, 1ms MPRT, <12ms GTG\rPorts: 2x HDMI 2.1, 1x DisplayPort 1.4, 1x Type-C DP Alt-Mode\rFeatures: G-Sync, Free Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/Corsair/32uhd144-a/32uhd144-01-500x500.png",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/Corsair/32uhd144-a/32uhd144-01-500x500.png",
     "Specifications": {
       "Display Size": "32 inch",
       "Display Type": "LED",
@@ -11808,7 +11808,7 @@
     "price": "98000",
     "description": "Resolution: WQHD 2K (2560 x 1440) \rDisplay: IPS, 144Hz, 7ms\rPorts: 1x HDMI, 1x DP, 4x USB\rFeatures: G-Sync, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/xg2703-gs/xg2703-gs-1-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/xg2703-gs/xg2703-gs-1-500x500.jpg",
     "Specifications": {
       "Display Size": "27 Inch",
       "Display Type": "LED",
@@ -11868,7 +11868,7 @@
     "price": "96300",
     "description": "Resolution: SDQHD (2560 x 2880)\rDisplay: Nano IPS, 60Hz, 5ms\rPorts: HDMI, DP, USB, USB Type-C\rFeatures: Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/28mq780-b/28mq780-b-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/28mq780-b/28mq780-b-01-500x500.webp",
     "Specifications": {
       "Display Size": "27.6 Inch",
       "Display Type": "Dual Up",
@@ -11924,7 +11924,7 @@
     "price": "100000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 360Hz, 1ms GtG\rPorts: 1x HDMI, 1x DP, 2X USB, Audio Jack\rFeatures: G-Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/rog-swift-360hz-pg259qn/rog-swift-360hz-pg259qn-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/rog-swift-360hz-pg259qn/rog-swift-360hz-pg259qn-500x500.jpg",
     "Specifications": {
       "Display Size": "24.5 Inch",
       "Display Type": "LED",
@@ -11982,7 +11982,7 @@
     "price": "101500",
     "description": "Resolution: QHD (2560 x 1440)\rDisplay: IPS, 165Hz, 5ms (GTG)\rPorts: DP 1.4 x 1,HDMI(v2.0) x 2, 4x USB 3.2 Gen 1 Type-A,Earphone Jack\rFeatures: Adaptive Sync, Flicker Free, TÜV Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/proart-pa328cgv/proart-pa328cgv-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/proart-pa328cgv/proart-pa328cgv-01-500x500.webp",
     "Specifications": {
       "Display Size": "34 inches",
       "Display Type": "LED",
@@ -12046,7 +12046,7 @@
     "price": "103100",
     "description": "Resolution:  (3440x1440) \rDisplay: IPS, 60Hz, 5ms (GTG)\rPorts: HDMI, DP, USB, USB Type-C\rFeatures: Adaptive Sync, Flicker Free, TÜV Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/proart-pa34vcnv/proart-pa34vcnv-05-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/proart-pa34vcnv/proart-pa34vcnv-05-500x500.webp",
     "Specifications": {
       "Display Size": "34 inches",
       "Display Type": "LED",
@@ -12109,7 +12109,7 @@
     "price": "111000",
     "description": "Resolution: FHD (1920 x 1080)\rDisplay: IPS, 360Hz, 1ms GtG\rPorts: 1x HDMI, 1x DP, 2x USB, Earphone jack\rFeatures: G-Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/rog-swift-pg259qnr/rog-swift-pg259qnr-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/rog-swift-pg259qnr/rog-swift-pg259qnr-500x500.webp",
     "Specifications": {
       "Display Size": "24.5 Inch",
       "Display Type": "LED",
@@ -12167,7 +12167,7 @@
     "price": "120000",
     "description": "Resolution: UWQHD (3440 x 1440) \rDisplay: VA, 100Hz, 5ms\rPorts: 2x HDMI, 1 x DP, 2x USB-A, 1x USB-B, 1x Type-C\rFeatures: AMD FreeSync, Flicker Free, Low Blue Light, 1800R Curved",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/viewsonic/vp3481a/vp3481a-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/viewsonic/vp3481a/vp3481a-01-500x500.webp",
     "Specifications": {
       "Display Size": "34 inch",
       "Display Type": "LED",
@@ -12228,7 +12228,7 @@
     "price": "118500",
     "description": "Resolution: 4K UHD (3840 x 2160)\rDisplay: IPS, 60Hz, 5ms (GTG)\rPorts: 2x HDMI, 3x USB Type-C\rFeatures: webOS, Flicker Free, Detachable Full HD webcam",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/32sr85u-w/32sr85u-w-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/32sr85u-w/32sr85u-w-01-500x500.webp",
     "Specifications": {
       "Display Size": "32\"",
       "Display Type": "LCD",
@@ -12281,7 +12281,7 @@
     "price": "122700",
     "description": "Resolution: UHD 4K (3840 x 2160)\rDisplay: Nano IPS, 144Hz, 1ms (GtG)\rPorts: 1 x DP, 2 x HDMI2.1, 2 x USB, 1 x 3.5mm jack\rFeatures: G-Sync, Free Sync, Low Blue Light, HDR10",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/27gp95r-b/27gp95r-b-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/27gp95r-b/27gp95r-b-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Panel Type": "Nano IPS",
@@ -12337,7 +12337,7 @@
     "price": "119499",
     "description": "Resolution: WQHD (2560x1440) 2K\rDisplay: OLED, 240Hz, 0.03ms GTG\rPorts: 2x HDMI,1x DP, 2 x USB Type-C, 4x USB Type-A\rFeatures: G-Sync. Anti-glare and low blue light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/Corsair/27qhd240/27qhd240-06-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/Corsair/27qhd240/27qhd240-06-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Display Type": "2K WQHD OLED",
@@ -12387,7 +12387,7 @@
     "price": "119900",
     "description": "Resolution: WQHD (2560x1440)\rDisplay: QD-OLED, 360Hz, 0.03ms (GTG)\rPorts: 2 x HDMI2.1, 1 x Display Port1.4a, 1x Headphone out\rFeatures: Anti-Reflection, Adaptive-Sync, DisplayHDR True Black 400",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/mpg-271qrx/mpg-271qrx-02-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/mpg-271qrx/mpg-271qrx-02-500x500.webp",
     "Specifications": {
       "Display Size": "26.5 inch",
       "Display Type": "LED",
@@ -12445,7 +12445,7 @@
     "price": "148000",
     "description": "Resolution: ultra-wide (3840x1080) 4K \rDisplay: VA, 144Hz, 4ms GTG\rPorts: 2x HDMI, 1x DP, 2x USB,3.5mm Mini-Jack\rFeatures: Free Sync, Flicker Free, Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/xg49vq/xg49vq-main-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/xg49vq/xg49vq-main-500x500.jpg",
     "Specifications": {
       "Display Size": "49 Inch",
       "Display Type": "LED",
@@ -12502,7 +12502,7 @@
     "price": "155000",
     "description": "Resolution: QHD (2560 x 1440)\rDisplay: OLED, 240Hz, 0.03ms (GTG)\rPorts: 1 x DisplayPort (1.4), 2 x HDMI (2.0), 2 x USB-A 3.0 / 3.1/3.2 Gen 1\rFeatures: Adaptive Sync, Flicker Free, TÜV Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/rog-swift-pg27aqdm/rog-swift-pg27aqdm-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/rog-swift-pg27aqdm/rog-swift-pg27aqdm-01-500x500.webp",
     "Specifications": {
       "Display Size": "26.5\"",
       "Display Type": "OLED",
@@ -12557,7 +12557,7 @@
     "price": "162300",
     "description": "Resolution: QHD (2560x1440)\rDisplay: OLED, 240Hz, 0.03ms \rPorts: 1 x DP, 2 x HDMI, 3 x USB 3.0, 1 x 3.5mm, AudioPort\rFeatures: G-Sync, Free Sync, Low Blue Light, HDR10",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/27gr95qe-b/27gr95qe-b-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/27gr95qe-b/27gr95qe-b-01-500x500.webp",
     "Specifications": {
       "Display Size": "27 inch",
       "Panel Type": "OLED",
@@ -12614,7 +12614,7 @@
     "price": "202000",
     "description": "Resolution: WQHD+(3840x1660)\rDisplay: Nano IPS, 144Hz, 1ms GtG\rPorts: 2x HDMI, 1xDP, 3x USB, Headphone Out\rFeatures: Reader Mode, Flicker Free",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/38wr85qc-w/38wr85qc-w-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/38wr85qc-w/38wr85qc-w-001-500x500.webp",
     "Specifications": {
       "Display Size": "38\"",
       "Display Type": "LCD",
@@ -12656,7 +12656,7 @@
     "price": "210000",
     "description": "Resolution: UWQHD (3440x1440)\rDisplay: OLED, 240Hz, 0.03ms (GTG)\rPorts: 2 x HDMI2.1, 1 x Display Port1.4, 1x Headphone out\rFeatures: Low Blue Light, Adaptive-Sync, 800R Curvature, DisplayHDR 400",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/rog-swift-oled-pg34wcdm/rog-swift-oled-pg34wcdm-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/rog-swift-oled-pg34wcdm/rog-swift-oled-pg34wcdm-01-500x500.webp",
     "Specifications": {
       "Display Size": "33.9\"",
       "Display Type": "OLED",
@@ -12713,7 +12713,7 @@
     "price": "274000",
     "description": "Resolution: 4K UHD 3840 x 2160 at 138 Hz\rDisplay: OLED, 138Hz, 0.1ms(GTG)\rPorts: HDMI, DP, USB, Earphone jack\rFeatures: Flicker Free, Low Blue Light, G-SYNC",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/rog-swift-pg42uq/rog-swift-pg42uq-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/asus/rog-swift-pg42uq/rog-swift-pg42uq-01-500x500.webp",
     "Specifications": {
       "Display Size": "41.5 Inch",
       "Panel Type": "OLED",
@@ -12768,7 +12768,7 @@
     "price": "305000",
     "description": "Resolution: 4K UltraFine OLED Pro (3840 x 2160)\rDisplay: OLED, 60Hz, 1ms GtG\rPorts: 1x HDMI, 2x DP,3x USB, Type-C\rFeatures: Flicker Free, Oled",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/lg-27ep950-b/lg-27ep950-b-27-inch-4K-monitor-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/lg-27ep950-b/lg-27ep950-b-27-inch-4K-monitor-01-500x500.jpg",
     "Specifications": {
       "Display Size": "27 Inch",
       "Panel Type": "OLED",
@@ -12820,7 +12820,7 @@
     "price": "443500",
     "description": "Resolution: 4K UltraFine OLED Pro (3840 x 2160)\rDisplay: OLED, 60Hz, 1ms GTG\rPorts: 1x HDMI, 2x DP, 3x USB, Type-C\rFeatures: Tilt Adjustment, High Dynamic Range Oled",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lg-monitor/32ep950-b/lg-32ep950-b-32-inch-4K-monitor-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/lg-monitor/32ep950-b/lg-32ep950-b-32-inch-4K-monitor-01-500x500.jpg",
     "Specifications": {
       "Display Size": "32 inch",
       "Panel Type": "OLED",
@@ -12872,7 +12872,7 @@
     "price": "47900",
     "description": "Resolution: WQHD(2560 x 1440)\rDisplay: IPS, 170Hz, 1ms MPRT\rPorts: 2x HDMI, 1x DisplayPort, 1x Earphone out\rFeatures: G-Sync Compatible, AMD FreeSync Premium",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/g321q/g321q-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/g321q/g321q-01-500x500.webp",
     "Specifications": {
       "Display Size": "31.5 inch",
       "Display Type": "LED",
@@ -12923,7 +12923,7 @@
     "price": "9300",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 100Hz, 5ms \rPorts: 1x HDMI, 1x DP\rFeatures: Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/npc/mf2208-ips/mf2208-ips-001-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/npc/mf2208-ips/mf2208-ips-001-500x500.webp",
     "Specifications": {
       "Display Size": "22\"",
       "Display Type": "TFT-LCD",
@@ -12966,7 +12966,7 @@
     "price": "19800",
     "description": "Resolution: 2K (2560×1440)\rDisplay: IPS, 60Hz, 6ms (GTG)\rPorts: HDMI, VGA, Audio Port\rFeatures: Low Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/xiaomi/rmmnt27nq/rmmnt27nq-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/xiaomi/rmmnt27nq/rmmnt27nq-01-500x500.webp",
     "Specifications": {
       "Display Size": "27-Inch",
       "Panel Type": "IPS",
@@ -13011,7 +13011,7 @@
     "price": "20500",
     "description": "Resolution: FHD (1920×1080)\rDisplay: IPS, 180Hz, 1ms\rPorts: DP1.4×1, HDMI 2.0×1, USB×1(only upgrade), Audio out×1\rFeatures: Low Blue Light, VESA wall mount",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm25-e231/dhi-lm25-e231-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/dhi-lm25-e231/dhi-lm25-e231-01-500x500.webp",
     "Specifications": {
       "Display Size": "24.5\"",
       "Display Type": "E-LED Backlit Display",
@@ -13057,7 +13057,7 @@
     "price": "41900",
     "description": "Resolution: WQHD (2560 x 1440)\rDisplay: Rapid IPS, 180Hz, 1ms GtG\rPorts: 2x HDMI, 1x DP, 1x Type-C, 1 x Audio Out\rFeatures: Adaptive-Sync, Anti Flicker, Less Blue Light",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/msi/g274qpf-e2/g274qpf-e2-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/msi/g274qpf-e2/g274qpf-e2-01-500x500.webp",
     "Specifications": {
       "Display Size": "27\" (69 cm)",
       "Display Type": "LED",
@@ -13113,7 +13113,7 @@
     "price": "45000",
     "description": "Resolution: QHD(2560x1440)\rDisplay: IPS, 75Hz, 4ms OD\rPorts: DP1.4×1, HDMI 2.1×1, Type C 65W×1，Audio out×1\rFeatures: VESA wall mount",
     "category": "monitor",
-    "main_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm32-p301a/dhi-lm32-p301a-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/monitor/dahua/dhi-lm32-p301a/dhi-lm32-p301a-01-500x500.webp",
     "Specifications": {
       "Display Size": "31.5\"",
       "Display Type": "E-LED",
