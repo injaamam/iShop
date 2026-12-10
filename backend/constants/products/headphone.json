@@ -598,7 +598,7 @@
     "price": "1375",
     "description": "Bluetooth: 5.3 Chip: JL7006F4\rBattery capacity: 800mah\rCharging about 2 hours\rUse time: up to 90 hours",
     "category": "headphone",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/headphone/hoco/w35-max/hoco w35-max-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/headphone/hoco/w35-air/w35-air-02-500x500.webp",
     "Specifications": {
       "Driver Magnet": "40mm",
       "Driver Diameter": "40mm",
@@ -708,7 +708,7 @@
     "price": "1099",
     "description": "Bluetooth: 5.3\rBattery capacity: 400mah\rCharging about 2 hours\rUse or tempo: 40 hours",
     "category": "headphone",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/headphone/hoco/w35/w35-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/headphone/hoco/w35-air/w35-air-02-500x500.webp",
     "Specifications": {
       "Driver Diameter": "40mm",
       "Connectivity": "Bluetooth, AUX, TF Card Mode",
@@ -2488,7 +2488,7 @@
     "price": "2750",
     "description": "High-Quality 50mm Speakers\rNoise-Cancelling Mic & One Key Mute Function\rStable Well-Built Metal Frame\rMulti-Platform Compatibility",
     "category": "headphone",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/headset/eksa/e900/e900-01-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/headset/eksa/e900-pro/e900-pro-03-500x500.webp",
     "Specifications": {
       "Driver Magnet": "50mm",
       "Color": "Red\r\nPurple",
@@ -4608,7 +4608,7 @@
     "price": "4000",
     "description": "Connectivity:  3.5mm Adapter\rDimensions:205 x 180 x 100 mm\rWeight: 0.25 kg",
     "category": "headphone",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/Accessories/HP Accssories/Headphone/HP Omen Wired Gaming Headset/OMEN-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/headphone/hp/h120/hp-h120-gaming-headset.jpg",
     "filter": {
       "Brand": "HP",
       "Connectivity": "Wired",
@@ -5065,7 +5065,7 @@
     "price": "6900",
     "description": "Frequency response: 20 Hz-20 KHz\rCardioid (unidirectional) Boom Mic\rMulti-Platform Compatibility\r3.5 mm audio jack",
     "category": "headphone",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/headset/logitech/g335/g335-black-1-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/headset/logitech/g331/g331-1-500x500.jpg",
     "Specifications": {
       "Driver Magnet": "Neodymium",
       "Frequency Range": "20 Hz-20 KHz",
@@ -5602,7 +5602,7 @@
     "price": "10800",
     "description": "7.1. surround sound, Game & chat balance\rBass adjustment sliders\rDual Chamber Drivers\rCompatible with PC and PS4",
     "category": "headphone",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/headphone/hyperx/cloud-alpha-s/cloud-alpha-s-06-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/headphone/hyperx/cloud-alpha/cloud-alpha-500x500.jpg",
     "Specifications": {
       "Driver Magnet": "Custom dynamic, 50mm with neodymium magnets",
       "Frequency Range": "13Hz – 27kHz",

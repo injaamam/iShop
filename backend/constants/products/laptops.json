@@ -77,7 +77,7 @@
     "price": "97000",
     "category": "laptop",
     "description": "Processor: Apple M1 chip with 8-core CPU and 7-core GPU\rRAM: 8GB, Storage: 256GB SSD\rDisplay: 13.3-inch 2560x1600 LED-backlit Retina\rFeatures: Backlit Magic Keyboard",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air/space-gray/13-inch/macbook-air-13-3-inch-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M1 chip",
@@ -366,7 +366,7 @@
     "price": "123000",
     "category": "laptop",
     "description": "Processor: Apple M2 chip, 8-core CPU with 4 performance cores and 4 efficiency cores\rRAM: 8GB, Storage: 256GB SSD\rDisplay: 13.6\" Liquid Retina display (2560 x 1664)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-silver-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M2 chip",
@@ -631,7 +631,7 @@
     "price": "123000",
     "category": "laptop",
     "description": "Processor: Apple M2 chip, 8-core CPU with 4 performance cores and 4 efficiency cores\rRAM: 8GB, Storage: 256GB SSD\rDisplay: 13.6\" Liquid Retina display (2560 x 1664)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-2022-m2-chip-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M2 chip",
@@ -696,7 +696,7 @@
     "price": "123000",
     "category": "laptop",
     "description": "Processor: Apple M2 chip, 8-core CPU with 4 performance cores and 4 efficiency cores\rRAM: 8GB, Storage: 256GB SSD\rDisplay: 13.6\" Liquid Retina display (2560 x 1664)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M2 chip",
@@ -973,7 +973,7 @@
     "price": "172000",
     "category": "laptop",
     "description": "Processor: Apple M2 chip, 8-core CPU with 4 performance cores and 4 efficiency cores\rRAM: 8GB, Storage: 512GB SSD\rDisplay: 13.6\" Liquid Retina display (2560 x 1664)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-2022-m2-chip-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M2 chip",
@@ -1173,7 +1173,7 @@
     "price": "179500",
     "category": "laptop",
     "description": "Processor: Apple M2 chip, 8-core CPU with 4 performance & 4 efficiency cores\rRAM:  8GB , Storage: 512GB SSD\rDisplay: 13.3-inch (diagonal) LED-backlit display with IPS technology\rFeatures: Magic Keyboard and the Touch Bar",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro/m2-chip/macbook-pro-13-inch-m2-silver-500x500.jpg",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor": "Apple M2 chip\r\n8-core CPU with 4 performance cores and 4 efficiency cores\r\n10-core GPU\r\n16-core Neural Engine\r\n100GB/s memory bandwidth",
       "Display": "Retina display\r\n13.3-inch (diagonal) LED-backlit display with IPS technology; 2560-by-1600 native resolution at 227 pixels per inch with support for millions of colors\r\n500 nits brightness\r\nThe wide color (P3)\r\nTrue Tone technology",
@@ -1213,7 +1213,7 @@
     "price": "145000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8‑core CPU, 8‑core GPU, 16‑core Neural Engine\rRAM: 8GB Unified Memory, Storage: 256GB SSD\rDisplay: 13.6-inch Liquid Retina display (2560x1664) with True Tone\rFeatures: Backlit Magic Keyboard with Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-2024/macbook-air-13-inch-m3-starlight/macbook-air-13-inch-m3-starlight-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -1411,7 +1411,7 @@
     "price": "145000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8‑core CPU, 10‑core GPU, 16‑core Neural Engine\rRAM: 8GB Unified Memory, Storage: 256GB SSD\rDisplay: 13.6-inch Liquid Retina display (2560x1664) with True Tone\rFeatures: Backlit Magic Keyboard with Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-2024/macbook-air-13-inch-m3-space-gray/macbook-air-13-inch-m3-space-gray-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -1544,7 +1544,7 @@
     "price": "145000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8‑core CPU, 8‑core GPU, 16‑core Neural Engine\rRAM: 8GB Unified Memory, Storage: 256GB SSD\rDisplay: 13.6-inch Liquid Retina display (2560x1664) with True Tone\rFeatures: Backlit Magic Keyboard with Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air/macbook-air-midnight/macbook-air-13-inch-m3-midnight-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -1677,7 +1677,7 @@
     "price": "190000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8‑core CPU, 10‑core GPU, 16‑core Neural Engine\rRAM: 8GB Unified Memory, Storage: 512GB SSD\rDisplay: 13.6-inch Liquid Retina display (2560x1664) with True Tone\rFeatures: Backlit Magic Keyboard with Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air/macbook-air-midnight/macbook-air-13-inch-m3-midnight-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -2015,7 +2015,7 @@
     "price": "244000",
     "category": "laptop",
     "description": "Processor: Apple M3 Pro, 11‑core CPU, 14‑core GPU, 16‑core Neural Engine\rRAM: 18GB, Storage: 512GB SSD\rDisplay: 14.2\" Liquid Retina display (3024 x 1664)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-14-inch-silver/macbook-pro-14-inch-silver-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Pro chip",
@@ -2075,7 +2075,7 @@
     "price": "215000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8-core CPU, 10-core GPU, 16-core Neural Engine\rRAM: 8GB, Storage: 512GB SSD\rDisplay: 14.2\" Liquid Retina display (3024 x 1664)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-m3/macbook-pro-m3-space-gray-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -2208,7 +2208,7 @@
     "price": "244000",
     "category": "laptop",
     "description": "Processor: Apple M3 Pro Chip, 11‑core CPU, 14‑core GPU, 16‑core Neural Engine\rRAM: 18GB Unified Memory, Storage: 512GB SSD\rDisplay: 14.2-inch Liquid Retina XDR Display (3024x1964)\rFeatures: Backlit Magic Keyboard with Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro/14-inch-space-black/macbook-pro-14-inch-space-black-1-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Pro chip",
@@ -2269,7 +2269,7 @@
     "price": "460000",
     "category": "laptop",
     "description": "Processor: Apple M3 Max, 14‑core CPU, 30‑core GPU, 16‑core Neural Engine\rRAM: 36GB, Storage: 1TB SSD\rDisplay: 16.2\" Liquid Retina display ( 3456 x 2234)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-16-inch-m3-pro-black/macbook-pro-16-inch-m3-pro-black-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Max",
@@ -2398,7 +2398,7 @@
     "price": "338000",
     "category": "laptop",
     "description": "Processor: Apple M3 Pro, 12‑core CPU, 18‑core GPU, 16‑core Neural Engine\rRAM: 18GB, Storage: 512GB SSD\rDisplay: 16.2\" Liquid Retina display (3456 x 2234)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-14-inch-silver/macbook-pro-14-inch-silver-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Pro chip",
@@ -21861,7 +21861,7 @@
     "price": "155000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8‑core CPU, 8‑core GPU, 16‑core Neural Engine\rRAM: 8GB Unified Memory, Storage: 256GB SSD\rDisplay: 13.6-inch Liquid Retina display (2560x1664) with True Tone\rFeatures: Backlit Magic Keyboard with Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-2024/macbook-air-13-inch-m3-silver/macbook-air-13-inch-m3-silver-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -22539,7 +22539,7 @@
     "price": "162000",
     "category": "laptop",
     "description": "Processor: Apple M2 chip, 8-core CPU with 4 performance cores and 4 efficiency cores\rRAM: 8GB, Storage: 256GB SSD\rDisplay: 15.3\" Liquid Retina display (2880 x 1864)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-15-inch-starlight-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M2 chip",
@@ -22677,7 +22677,7 @@
     "price": "162000",
     "category": "laptop",
     "description": "Processor: Apple M2 chip, 8-core CPU with 4 performance cores and 4 efficiency cores\rRAM: 8GB, Storage: 256GB SSD\rDisplay: 15.3\" Liquid Retina display (2880 x 1864)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-15-inch-silver-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M2 chip",
@@ -23764,7 +23764,7 @@
     "price": "173000",
     "category": "laptop",
     "description": "Processor: Apple M2 chip, 8-core CPU with 4 performance cores and 4 efficiency cores\rRAM: 8GB, Storage: 512GB SSD\rDisplay: 15.3\" Liquid Retina display (2880 x 1864)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-15-inch-starlight-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M2 chip",
@@ -23830,7 +23830,7 @@
     "price": "173000",
     "category": "laptop",
     "description": "Processor: Apple M2 chip, 8-core CPU with 4 performance cores and 4 efficiency cores\rRAM: 8GB, Storage: 512GB SSD\rDisplay: 15.3\" Liquid Retina display (2880 x 1864)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-15-inch-space-gray-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M2 chip",
@@ -24561,7 +24561,7 @@
     "price": "180000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8‑core CPU, 10‑core GPU, 16‑core Neural Engine\rRAM: 8GB Unified Memory, Storage: 256GB SSD\rDisplay: 15.3-inch Liquid Retina display (2560x1664) with True Tone\rFeatures: Backlit Magic Keyboard with Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air/macbook-air-midnight/macbook-air-13-inch-m3-midnight-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -24625,7 +24625,7 @@
     "price": "180000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8‑core CPU, 10‑core GPU, 16‑core Neural Engine\rRAM: 8GB Unified Memory, Storage: 256GB SSD\rDisplay: 15.3-inch Liquid Retina display (2560x1664) with True Tone\rFeatures: Backlit Magic Keyboard with Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-2024/macbook-air-13-inch-m3-silver/macbook-air-13-inch-m3-silver-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -24689,7 +24689,7 @@
     "price": "180000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8‑core CPU, 10‑core GPU, 16‑core Neural Engine\rRAM: 8GB Unified Memory, Storage: 256GB SSD\rDisplay: 15.3-inch Liquid Retina display (2560x1664) with True Tone\rFeatures: Backlit Magic Keyboard with Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-2024/macbook-air-13-inch-m3-starlight/macbook-air-13-inch-m3-starlight-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -24753,7 +24753,7 @@
     "price": "180000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8‑core CPU, 10‑core GPU, 16‑core Neural Engine\rRAM: 8GB Unified Memory, Storage: 256GB SSD\rDisplay: 15.3-inch Liquid Retina display (2560x1664) with True Tone\rFeatures: Backlit Magic Keyboard with Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-2024/macbook-air-13-inch-m3-space-gray/macbook-air-13-inch-m3-space-gray-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -25171,7 +25171,7 @@
     "price": "185000",
     "category": "laptop",
     "description": "Processor: Apple M2 chip, 8-core CPU with 4 performance cores and 4 efficiency cores\rRAM: 8GB, Storage: 512GB SSD\rDisplay: 15.3\" Liquid Retina display (2880 x 1864)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-15-inch-midnight-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M2 chip",
@@ -25751,7 +25751,7 @@
     "price": "202000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8‑core CPU, 10‑core GPU, 16‑core Neural Engine\rRAM: 8GB Unified Memory, Storage: 512GB SSD\rDisplay: 15.3-inch Liquid Retina display (2560x1664) with True Tone\rFeatures: Backlit Magic Keyboard with Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-2024/macbook-air-13-inch-m3-starlight/macbook-air-13-inch-m3-starlight-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-air-m2-chip/macbook-air-m2-chip-01-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -26024,7 +26024,7 @@
     "price": "210000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8-core CPU, 10-core GPU, 16-core Neural Engine\rRAM: 8GB, Storage: 512GB SSD\rDisplay: 14.2\" Liquid Retina display (3024 x 1664)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-14-inch-silver/macbook-pro-14-inch-silver-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -26829,7 +26829,7 @@
     "price": "255000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8-core CPU, 10-core GPU, 16-core Neural Engine\rRAM: 16GB, Storage: 512GB SSD\rDisplay: 14.2\" Liquid Retina display (3024 x 1664)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-m3/macbook-pro-m3-space-gray-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -26892,7 +26892,7 @@
     "price": "238000",
     "category": "laptop",
     "description": "Processor: Apple M3 chip with 8-core CPU, 10-core GPU, 16-core Neural Engine\rRAM: 8GB, Storage: 1TB SSD\rDisplay: 14.2\" Liquid Retina display (3024 x 1664)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-m3/macbook-pro-m3-space-gray-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 chip",
@@ -27888,7 +27888,7 @@
     "price": "339000",
     "category": "laptop",
     "description": "Processor: Apple M3 Pro, 12‑core CPU, 18‑core GPU, 16‑core Neural Engine\rRAM: 18GB, Storage: 1TB SSD\rDisplay: 14.2\" Liquid Retina display (3024 x 1664)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-16-inch-m3-pro-black/macbook-pro-16-inch-m3-pro-black-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Pro chip",
@@ -28093,7 +28093,7 @@
     "price": "335000",
     "category": "laptop",
     "description": "Processor: Apple M3 Pro, 12‑core CPU, 18‑core GPU, 16‑core Neural Engine\rRAM: 18GB, Storage: 1TB SSD\rDisplay: 14.2\" Liquid Retina display (3024 x 1664)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-14-inch-silver/macbook-pro-14-inch-silver-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Pro chip",
@@ -28308,7 +28308,7 @@
     "price": "338000",
     "category": "laptop",
     "description": "Processor: Apple M3 Pro, 12‑core CPU, 18‑core GPU, 16‑core Neural Engine\rRAM: 18GB, Storage: 512GB SSD\rDisplay: 16.2\" Liquid Retina display (3456 x 2234)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-16-inch-m3-pro-black/macbook-pro-16-inch-m3-pro-black-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Pro chip",
@@ -28446,7 +28446,7 @@
     "price": "393500",
     "category": "laptop",
     "description": "Processor: Apple M3 Pro, 12‑core CPU, 18‑core GPU, 16‑core Neural Engine\rRAM: 36GB, Storage: 512GB SSD\rDisplay: 16.2\" Liquid Retina display (3456 x 2234)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-16-inch-m3-pro-black/macbook-pro-16-inch-m3-pro-black-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Pro chip",
@@ -28507,7 +28507,7 @@
     "price": "415000",
     "category": "laptop",
     "description": "Processor: Apple M3 Pro, 12‑core CPU, 18‑core GPU, 16‑core Neural Engine\rRAM: 36GB, Storage: 1TB SSD\rDisplay: 16.2\" Liquid Retina display (3456 x 2234)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-16-inch-silver/macbook-pro-16-inch-silver-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Pro chip",
@@ -28568,7 +28568,7 @@
     "price": "410000",
     "category": "laptop",
     "description": "Processor: Apple M3 Pro, 12‑core CPU, 18‑core GPU, 16‑core Neural Engine\rRAM: 36GB, Storage: 512GB SSD\rDisplay: 16.2\" Liquid Retina display (3456 x 2234)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-14-inch-silver/macbook-pro-14-inch-silver-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Pro chip",
@@ -28629,7 +28629,7 @@
     "price": "450000",
     "category": "laptop",
     "description": "Processor: Apple M3 Max, 14‑core CPU, 30‑core GPU, 16‑core Neural Engine\rRAM: 36GB, Storage: 1TB SSD\rDisplay: 14.2\" Liquid Retina display (3024 x 1964)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-16-inch-m3-pro-black/macbook-pro-16-inch-m3-pro-black-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Max",
@@ -28691,7 +28691,7 @@
     "price": "450000",
     "category": "laptop",
     "description": "Processor: Apple M3 Max, 14‑core CPU, 30‑core GPU, 16‑core Neural Engine\rRAM: 36GB, Storage: 1TB SSD\rDisplay: 14.2\" Liquid Retina display (3024 x 1964)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-14-inch-silver/macbook-pro-14-inch-silver-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Max",
@@ -28753,7 +28753,7 @@
     "price": "425000",
     "category": "laptop",
     "description": "Processor: Apple M3 Pro, 12‑core CPU, 18‑core GPU, 16‑core Neural Engine\rRAM: 36GB, Storage: 1TB SSD\rDisplay: 16.2\" Liquid Retina display (3456 x 2234)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-16-inch-m3-pro-black/macbook-pro-16-inch-m3-pro-black-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Pro chip",
@@ -29031,7 +29031,7 @@
     "price": "538000",
     "category": "laptop",
     "description": "Processor: Apple M3 Max, 16‑core CPU, 40‑core GPU, 16‑core Neural Engine\rRAM: 48GB, Storage: 1TB SSD\rDisplay: 16.2\" Liquid Retina display ( 3456 x 2234)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-14-inch-silver/macbook-pro-14-inch-silver-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Max",
@@ -29091,7 +29091,7 @@
     "price": "765000",
     "category": "laptop",
     "description": "Processor: Apple M3 Max, 16‑core CPU, 40‑core GPU, 16‑core Neural Engine\rRAM: 64GB, Storage: 4TB SSD\rDisplay: 16.2\" Liquid Retina display ( 3456 x 2234)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-16-inch-m3-pro-black/macbook-pro-16-inch-m3-pro-black-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Max",
@@ -29151,7 +29151,7 @@
     "price": "1095000",
     "category": "laptop",
     "description": "Processor: Apple M3 Max, 16‑core CPU, 40‑core GPU, 16‑core Neural Engine\rRAM: 128GB, Storage: 8TB SSD\rDisplay: 16.2\" Liquid Retina display ( 3456 x 2234)\rFeatures: Backlit Magic Keyboard and the Touch ID",
-    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/macbook-pro-16-inch-m3-pro-black/macbook-pro-16-inch-m3-pro-black-01-500x500.webp",
+    "main_image": "https://raw.githubusercontent.com/injaamam/iShop/main/images/image/cache/catalog/laptop/apple/apple-macbook-pro-14-m4/apple-macbook-pro-14-m4-001-500x500.webp",
     "Specifications": {
       "Processor Brand": "Apple",
       "Processor Model": "M3 Max",
